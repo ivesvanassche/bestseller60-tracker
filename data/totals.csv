@@ -1,61 +1,509 @@
 chart,points,title,author,weeks,best,last_rank,last_week,id
+top60,2101,Onderhuids,Nicci French,42,2,56,2003-W52,38118
+top60,1793,De tweeling,Tessa de Loo,42,5,36,2003-W46,3668
+top60,1658,De onderstroom,Nicci Gerrard,32,1,52,2003-W43,39094
+top60,1498,De kleine vriend,Donna Tartt,37,2,28,2003-W52,2352
+top60,1427,De claim,John Grisham,32,1,57,2003-W38,2159
+top60,1413,Godin van de jacht,Heleen van Royen,28,1,48,2003-W47,53035
+top60,1353,Waarom mannen niet luisteren en vrouwen niet kunnen…,Allan & Barbara Pease,39,10,34,2003-W52,38789
+top60,1347,De mensen die weggingen,Nicci French,30,1,41,2003-W52,4289
+top60,1342,De Cock en moord in reclame,Baantjer,26,1,54,2003-W42,3090
+top60,1305,Koningin Noor van Jordanië,Noor,28,3,49,2003-W40,7153
+top60,1270,Waarom mannen liegen en vrouwen…,Allan & Barbara Pease,36,7,57,2003-W46,3416
+top60,1149,De verborgen glimlach,Nicci French,20,1,6,2003-W52,38561
+top60,1148,De wereld van Sofie,Jostein Gaarder,32,4,56,2003-W44,5756
+top60,1064,Het zwijgen van Maria Zachea,Judith Koelemeijer,33,11,52,2003-W37,6365
+top60,1020,De vrouw op de foto,Leif Davidsen,30,14,35,2003-W34,4766
+top60,997,Hoe word ik een rat?,Joep Schrijvers,37,10,47,2003-W43,54441
+top60,966,Stupid white men,Michael Moore,29,6,56,2003-W45,3671
+top60,948,Het geheugenspel,Nicci French,39,15,57,2003-W52,38560
+top60,937,Het duister dat ons scheidt,Renate Dorrestein,21,6,54,2003-W40,2835
+top60,932,Sleuteloog,Hella S. Haasse,26,8,17,2003-W52,37892
+top60,918,God's gym,Leon de Winter,25,6,59,2003-W47,23959
+top60,917,Tijdelijk nieuw,Kees van Kooten,20,3,51,2003-W40,2301
+top60,872,Het rijk van de gouden draak,Isabel Allende,17,2,52,2003-W42,3496
+top60,849,De Cock en geen excuus voor moord,Baantjer,15,1,7,2003-W52,3083
+top60,840,De terroristenjaagster,Rita Katz,21,10,56,2003-W42,39023
+top60,835,De nieuwe man,Thomas Rosenboom,21,2,56,2003-W30,19132
+top60,830,Witte oleander,Janet Fitch,22,5,45,2003-W45,24016
+top60,814,De nachtwandelaar,Marianne Fredriksson,19,7,53,2003-W43,5748
+top60,809,Phileine zegt sorry,Ronald Giphart,20,3,39,2003-W52,4362
+top60,806,Het platte land,Youp van 't Hek,24,3,60,2003-W37,6727
+top60,805,Honderd mannen,Mart Smeets,16,3,55,2003-W39,1570
+top60,778,Bezeten van mij,Nicci French,35,14,48,2003-W42,38368
+top60,777,De geboorte van een gezin,Daphne Deckers,20,6,44,2003-W24,39707
+top60,767,Moordenaar zonder gezicht,Henning Mankell,20,12,44,2003-W25,41280
+top60,721,Het Janson Dilemma,Robert Ludlum,20,4,58,2003-W33,2597
+top60,707,Char. Het medium,Char Margolis & Alicia Tisdale,19,2,46,2003-W45,19319
+top60,648,Dikkie Dik jarig!,Jet Boeke,17,8,59,2003-W27,2966
+top60,617,Liefdeslevens,Josie Lloyd & Emlyn Rees,14,7,34,2003-W24,6905
+top60,606,De langverwachte,Abdelkader Benali,16,7,52,2003-W35,3614
+top60,605,Het rode gevaar,Tom Clancy,15,8,24,2003-W25,2153
+top60,594,Dagboek van een nanny,Emma McLaughlin,16,16,36,2003-W40,5619
+top60,586,Leven om het te vertellen,Gabriel García Márquez,18,6,54,2003-W22,3577
+top60,581,Schaduwkind,P.F. Thomése,14,5,48,2003-W52,28024
+top60,580,Radeloos,Carry Slee,18,13,46,2003-W43,52754
+top60,577,Liegangst,Youp van 't Hek,10,1,2,2003-W52,6728
+top60,558,Quentins,Maeve Binchy,12,9,22,2003-W22,4143
+top60,549,Snoecks 2004,"Jong, H. de",10,2,8,2003-W52,5835
+top60,545,Het geheim van Eberwein,Boudewijn Büch,12,3,35,2003-W20,3644
+top60,545,Uit de dood herrezen,Fred Vargas,16,10,53,2003-W42,4773
+top60,515,Fokke & Sukke. Het afzien van 2002,,15,7,45,2003-W19,6855
+top60,507,Harry Potter and the order of the phoenix,"J.K. Rowling, Jack Thorne",10,1,50,2003-W37,3
+top60,502,Zijn laatste wil,Elizabeth George,12,8,24,2003-W52,2164
+top60,499,Hoe overleef ik een gebroken hart?,Francine Oomen,13,3,50,2003-W50,32512
+top60,493,De duivel draagt Prada. Filmeditie,Lauren Weisberger,18,19,52,2003-W44,21081
+top60,490,Fokke & Sukke hebben geen idee,Reid,19,11,37,2003-W50,6856
+top60,481,Doorzakken bij Jamin,Hanneke Groenteman,9,2,21,2003-W52,6734
+top60,480,Mijn verhaal,Hillary Rodham Clinton,12,7,45,2003-W36,4387
+top60,474,De verborgen geschiedenis,Donna Tartt,16,10,55,2003-W40,2346
+top60,468,Van oma mag dat wel,Carry Slee,13,5,48,2003-W51,4648
+top60,461,Het aanzien van 2002,,10,1,49,2003-W14,3415
+top60,460,Dit is het begin,Sean French,11,10,23,2003-W52,4297
+top60,447,Liefde is vreemd,Herman Finkers,16,18,38,2003-W50,58815
+top60,441,De asielzoeker,Arnon Grunberg,13,10,46,2003-W37,37121
+top60,425,De zesde mei,Tomas Ross,10,6,48,2003-W46,2307
+top60,418,De kunst van het geluk,Dalai Lama,25,14,55,2003-W38,38635
+top60,411,De Altman code,Robert Ludlum & Gayle Lynds,10,9,9,2003-W52,2625
+top60,401,De gelukkige huisvrouw. Filmeditie.,Heleen van Royen,22,23,58,2003-W44,52902
+top60,395,De Movo Tapes,A.F.Th. van der Heijden,10,4,56,2003-W17,1747
+top60,392,De onzichtbaren,Karel Glastra van Loon,8,7,18,2003-W52,1574
+top60,390,Het cultureel woordenboek,,23,25,57,2003-W47,4290
+top60,389,Het veilige huis,Nicci French,22,19,51,2003-W43,38465
+top60,384,De voorlezer. Filmeditie.,Bernhard Schlink,8,6,22,2003-W49,57658
+top60,384,De eeuw van mijn vader,Geert Mak,11,15,33,2003-W52,44329
+top60,382,"Jamie, de basis van het koken",Jamie Oliver,15,16,44,2003-W20,20223
+top60,351,Mevrouw de minister,Madeleine Albright,12,4,53,2003-W52,7323
+top60,330,De vergankelijkheid,Midas Dekkers,17,17,56,2003-W38,2829
+top60,329,Opwaartse drukte,Daphne Deckers,6,4,4,2003-W52,4565
+top60,324,Onbewaakt ogenblik,David Baldacci,7,8,16,2003-W52,23374
+top60,321,Verlies,Nicci French,6,4,15,2003-W52,4293
+top60,320,Heer Bommel overtreft zichzelf,Marten Toonder,10,12,50,2003-W28,2302
+top60,313,Herinnering aan mijn Chili,Isabel Allende,12,13,51,2003-W52,3497
+top60,301,Garfield 41,Jim Davis,12,13,37,2003-W19,2117
+top60,301,Dreamcatcher (Dromenvanger),Stephen King,11,15,50,2003-W22,2557
+top60,301,Verloren seizoen,John Grisham,8,5,50,2003-W45,2189
+top60,300,Harry Potter en de Orde van de Feniks,"J.K. Rowling, Jack Thorne",5,1,1,2003-W52,59375
+top60,299,Hals over kop,Jill Mansell,12,18,50,2003-W44,17890
+top60,293,Oude liefde roest niet,Josie Lloyd & Emlyn Rees,12,28,41,2003-W37,37951
+top60,292,Een schitterend gebrek,Arthur Japin,10,9,57,2003-W51,34197
+top60,292,Harry Potter en de Orde van de Feniks,J.K. Rowling,5,2,3,2003-W52,59376
+top60,287,Het cabaret van Kopspijkers,Owen Schumacher,6,5,20,2003-W52,6731
+top60,283,Jip en …,Annie M.G. Schmidt en Fiep Westendorp,11,11,33,2003-W38,5107
+top60,282,Het boek Eva,Marianne Fredriksson,10,15,47,2003-W52,5745
+top60,280,Thrillerpakket 2003,,10,15,53,2003-W28,6802
+top60,277,De Aardkinderen 5. Een vuurplaats in steen.,Jean M. Auel,9,11,57,2003-W24,23760
+top60,275,De lekkerste tapas,,17,18,57,2003-W39,59981
+top60,269,Wie scheep gaat,Rascha Peper,14,15,56,2003-W35,1596
+top60,263,De Cock en de dood van de Helende Meesters,Baantjer,7,10,44,2003-W11,3092
+top60,262,"Clarence Seedorf, de biografie",Simon Zwartkruis,9,14,57,2003-W31,5755
+top60,258,Werelden van tijd,Hans Achterhuis,5,2,29,2003-W19,6085
+top60,255,Kikker is verliefd,Max Velthuijs,6,4,52,2003-W11,29459
+top60,252,Mijn woestijn,Waris Dirie,14,22,58,2003-W43,7158
+top60,250,Eva Luna,Isabel Allende,10,16,43,2003-W51,4366
+top60,248,De kleine blonde dood,Boudewijn Büch,8,11,60,2003-W16,4253
+top60,247,Harry Potter en de gevangene van Azkaban,J.K. Rowling,12,23,30,2003-W52,61301
+top60,247,Hoor en wederhoor,Paul Witteman,6,11,11,2003-W52,5645
+top60,246,Aasvlieg,Patricia Cornwell,6,10,22,2003-W52,2560
+top60,242,Lekker snel,Rudolph van Veen,9,10,10,2003-W52,1835
+top60,231,Supermarktwijngids 2004,Nicolaas Klei,5,9,13,2003-W52,6262
+top60,228,Happy days met the naked chef,Jamie Oliver,17,31,44,2003-W52,20246
+top60,227,Sterren,Mart Smeets,5,10,19,2003-W52,1605
+top60,220,Wespennest,Patricia Cornwell,8,20,56,2003-W36,2563
+top60,220,De donkere toren 5. Wolven van de Calla,Stephen King,7,3,42,2003-W52,2531
+top60,217,Dochter van de nomaden,Waris Dirie,7,11,51,2003-W44,7151
+top60,217,De Telegraaf huishoudgids 2003-2004,Emile Bode,6,11,46,2003-W52,5168
+top60,215,De wreker,Frederick Forsyth,8,22,36,2003-W52,2179
+top60,211,Waarom mannen maar één ding tegelijk kunnen …,Allan & Barbara Pease,7,19,45,2003-W52,3424
+top60,210,The naked chef,Jamie Oliver,15,14,14,2003-W52,20240
+top60,210,De passievrucht,Karel Glastra van Loon,7,12,12,2003-W52,2852
+top60,206,Gloed,Sándor Márai,14,28,55,2003-W30,3490
+top60,206,Wijnalmanak 2004,Hubrecht Duijker,11,29,43,2003-W52,3426
+top60,205,Voor jou,Leendert Jan Vis,7,2,45,2003-W15,54710
+top60,202,Broodje springlevend,Bart Chabot,7,17,49,2003-W43,3970
+top60,195,Alles is verlicht,Jonathan Safran Foer,6,20,35,2003-W10,38138
+top60,190,Mijn leven als geisha,Mineko Iwasaki,9,20,37,2003-W24,3749
+top60,189,De Dominee,Bart Middelburg & Paul Vugts,5,14,42,2003-W48,1594
+top60,189,Buiten is het maandag,Bernlef,7,25,49,2003-W52,1753
+top60,185,Hoe God verdween uit Jorwerd,Geert Mak,10,14,56,2003-W51,2876
+top60,184,De leukste touwfiguren,,5,7,59,2003-W30,2483
+top60,180,De vierde hand,John Irving,8,24,57,2003-W13,2294
+top60,180,De larf,Midas Dekkers,9,24,24,2003-W17,47340
+top60,176,De schippers van de Kameleon,H. de Roos,10,24,46,2003-W34,1662
+top60,172,Dif 1,,5,7,40,2003-W51,1582
+top60,169,Geknipt voor Miranda,Jill Mansell,10,21,60,2003-W41,2533
+top60,165,De stad van de wilde goden,Isabel Allende,7,31,47,2003-W12,3493
+top60,165,kleine pluis,Dick Bruna,7,10,53,2003-W47,54817
+top60,163,The naked chef is terug,Jamie Oliver,12,29,38,2003-W52,20247
+top60,158,Het verhaal gaat 6,Nico ter Linden,5,16,50,2003-W48,5637
+top60,155,Siegfried,Harry Mulisch,8,27,51,2003-W19,2303
+top60,150,Nederland Museumland,,6,24,40,2003-W17,60091
+top60,149,Harry Potter en de Vuurbeker,J.K. Rowling,8,26,37,2003-W52,61304
+top60,147,Midzomermoord,Henning Mankell,5,18,58,2003-W12,41489
+top60,147,De pianostemmer,Daniel Mason,8,34,49,2003-W13,24330
+top60,146,Het gesloten koninkrijk,Carmen Bin Ladin,5,8,57,2003-W43,26665
+top60,146,Elizabeth Costello,J.M. Coetzee,7,29,47,2003-W45,6632
+top60,143,De ramp,Kees Slager,5,16,59,2003-W10,5047
+top60,143,De boot gemist,Jill Mansell,7,30,54,2003-W37,20609
+top60,142,Gekaapt!,Thea Beckman,6,21,46,2003-W42,6086
+top60,141,De kus,Danielle Steel,6,22,42,2003-W10,2528
+top60,140,Lisa's adem,Karel Glastra van Loon,7,25,50,2003-W52,2936
+top60,137,Volgens Maria Magdalena,Marianne Fredriksson,5,25,45,2003-W20,4378
+top60,136,Tussen gekken & gajes,Stella Braam,6,23,47,2003-W19,3965
+top60,136,Het Halidon complot,Robert Ludlum,6,31,48,2003-W34,2555
+top60,136,Rare snuiters,Midas Dekkers,5,22,30,2003-W40,2872
+top60,136,Harry Potter en de steen der wijzen,J.K. Rowling,6,13,27,2003-W52,61297
+top60,133,Supermarktwijngids 2002-2003,Nicolaas Klei,8,25,57,2003-W18,6245
+top60,133,Blauwe horizon,Wilbur Smith,6,22,60,2003-W49,1940
+top60,131,Lang leve de boze heks,Hanna Kraan,3,4,41,2003-W43,6089
+top60,126,Het stenen concilie,Jean-Christophe Grangé,5,16,54,2003-W48,4810
+top60,121,Absolute vrienden,John le Carré,4,24,29,2003-W52,2535
+top60,120,Hoe overleef ik mezelf?,Francine Oomen,3,14,31,2003-W43,32510
+top60,117,Het meer van de meisjes,Carol Goodman,7,37,55,2003-W35,4633
+top60,114,In ongenade,J.M. Coetzee,5,17,59,2003-W50,6635
+top60,113,Vier visies op de dood. Boekenweekessays 2003,,2,3,6,2003-W13,7265
+top60,112,De alchemist,Paulo Coelho,11,37,60,2003-W52,33939
+top60,110,De villa,Danielle Steel,4,27,40,2003-W22,2573
+top60,110,Heldinnen,Ronald Giphart & Eric van den Elsen,3,15,32,2003-W38,6261
+top60,109,Hard Gras 34,,4,21,40,2003-W19,1581
+top60,107,Voor nu en altijd,Danielle Steel,5,27,45,2003-W22,2529
+top60,107,Jip en Janneke vakantieboek,Annie M.G. Schmidt,5,22,55,2003-W31,5104
+top60,106,Inpakken & wegwezen 2003,,5,34,39,2003-W27,2848
+top60,105,De Aardkinderen 5. Een vuurplaats in steen o,Jean M. Auel,4,21,55,2003-W23,2168
+top60,104,Liever verliefd,Simone Lensink,5,22,45,2003-W18,7383
+top60,104,Elf minuten,Paulo Coelho,6,24,58,2003-W47,37910
+top60,103,Beau's handboek voor studenten,Beau van Erven Dorens,6,24,50,2003-W40,7358
+top60,103,Weerwolvenbos,Paul van Loon,3,12,17,2003-W42,29740
+top60,100,De Gruffalo,Julia Donaldson & Axel Scheffler,2,11,11,2003-W42,54685
+top60,99,Lang leve de dood!,Gerrit Komrij,4,20,25,2003-W13,2295
+top60,99,Als leven pijn doet,René Diekstra,5,31,35,2003-W18,6822
+top60,98,De sirene,Val McDermid,7,38,44,2003-W37,2568
+top60,98,Polleke,Guus Kuijer,3,25,33,2003-W43,5106
+top60,97,Schaduwspel,Thomas Sanders,3,26,26,2003-W40,2178
+top60,95,Nachtschade,Karin Slaughter,6,37,54,2003-W35,24842
+top60,95,Dubbele leugen,Mary Higgins Clark,4,29,39,2003-W43,2575
+top60,94,Het boek met alle antwoorden,Carol Bolt,5,28,28,2003-W15,46243
+top60,94,Ga en praat met vreemden,Loesje,5,34,48,2003-W26,2163
+top60,94,De gouverneurs van Wyoming,Annie Proulx,3,23,34,2003-W27,5749
+top60,93,Blinde ambitie,Eduard J. Bomhoff,3,21,42,2003-W07,5641
+top60,93,De zoontjesfabriek,Ayaan Hirsi Ali,3,25,33,2003-W07,5266
+top60,93,De vrouw als karretje,Jan Mulder,5,31,59,2003-W20,2304
+top60,92,Je zal er maar mee getrouwd zijn,Heleen van Royen,6,37,54,2003-W52,5624
+top60,91,Zingende botten,Boudewijn Büch,2,15,16,2003-W13,7261
+top60,91,Shopaholic! zegt ja,Sophie Kinsella,5,39,45,2003-W31,4642
+top60,91,Kees de jongen,Theo Thijssen,3,18,49,2003-W51,2821
+top60,90,De kraaien zullen het zeggen,Ann-Marie MacDonald,3,24,25,2003-W52,3990
+top60,87,Vossenjacht,Minette Walters,5,33,51,2003-W24,1925
+top60,87,Harry Potter en de geheime kamer,J.K. Rowling,4,31,31,2003-W52,61300
+top60,86,"Ik heet Anne, zei ze, Anne Frank",J. van Maarsen,3,19,41,2003-W22,6631
+top60,86,Iris,Jan Mulder,3,23,38,2003-W40,2318
+top60,86,Een mooie hondenbaan,Paul Rosenmöller,2,12,24,2003-W45,5644
+top60,85,De Movo Tapes (gebonden editie),A.F.Th. van der Heijden,2,11,26,2003-W09,1746
+top60,85,De opstandigen,Sándor Márai,6,30,55,2003-W32,3495
+top60,84,"De dag zal komen, Janus",Nico ter Linden,3,15,60,2003-W14,7264
+top60,83,Het Sinterklaasboek voor peuters en kleuters,Marianne Busser & Ron Schröder,4,24,46,2003-W48,40420
+top60,82,Hoe overleef ik mijn familie,John Cleese,2,19,21,2003-W45,4384
+top60,81,Het Ajax boek,Michel Sleutelberg,5,38,51,2003-W50,4102
+top60,80,Hopeloos verliefd,Angelika Glitz,2,15,15,2003-W08,6081
+top60,80,Meester Jaap maakt er een puinhoop van,Jacques Vriens & Annet Schaap,2,20,22,2003-W42,3322
+top60,78,Het monsterverbond,Carolien Roodvoets,2,15,29,2003-W45,7112
+top60,76,Jij bent de liefste,Hans & Monique Hagen,4,22,53,2003-W10,45061
+top60,76,Hotel Terminus,Kristien Hemmerechts,2,19,19,2003-W13,7262
+top60,76,De boeken van de nar 3. Het lot van de nar,Robin Hobb,3,30,36,2003-W34,1943
+top60,76,Spoorboekje 2004,-,3,19,40,2003-W52,7286
+top60,75,Het Italië-gevoel,Diverse auteurs,3,26,43,2003-W26,4375
+top60,75,De bewoonde wereld,Nicci French,8,37,60,2003-W36,38464
+top60,75,Het complete kookboek,May,4,25,59,2003-W42,4053
+top60,75,Gestolen gezicht,Latifa,6,32,55,2003-W43,6395
+top60,73,Echt verliefd!,Cathy Kelly,5,26,56,2003-W19,4635
+top60,73,Oud kwaad,John Connolly,5,27,60,2003-W32,4299
+top60,72,Ik omhels je met duizend armen,Ronald Giphart,2,21,29,2003-W13,55476
+top60,72,De reis van de voorganger,Per Olof Enquist,5,36,54,2003-W31,3166
+top60,71,De nieuwe man (gebonden editie),Thomas Rosenboom,3,26,57,2003-W12,1793
+top60,71,Toptrillers spanningspakket,Latifa,4,35,58,2003-W29,5310
+top60,71,Een lichte koude huivering,Karin Slaughter,3,31,35,2003-W46,25120
+top60,70,De avonden 1,Gerard Reve & Dick Matena,3,31,51,2003-W13,2297
+top60,70,Lonely Planet pakt uit,Tony Wheeler,5,43,60,2003-W38,7143
+top60,69,Het huis van de maskers,Daniel Hecht,3,30,41,2003-W40,2549
+top60,67,Utrecht 1942,Frans Crone,2,21,34,2003-W44,60341
+top60,66,Moordboek,Jonathan Kellerman,3,27,53,2003-W25,2540
+top60,65,De liefde. Het boek met alle antwoorden,Carol Bolt,2,25,25,2003-W08,5188
+top60,65,Was ik maar nooit gegaan!,Diverse auteurs,3,25,51,2003-W26,4374
+top60,65,Bruiloft aan zee,Abdelkader Benali,5,32,48,2003-W31,2867
+top60,61,Hoe kluts ik een muts,Nina Killham,7,48,50,2003-W19,6391
+top60,60,Daar ligt het,Eva Gerlach,2,23,39,2003-W08,7718
+top60,60,Het kleine boekje van stoppen met roken,Allen Carr,5,45,47,2003-W50,20945
 top60,60,Orlando,Harry Whittaker,1,1,1,2026-W49,93588
+top60,59,Daar ligt het,Eva Gerlach,1,2,2,2003-W06,3658
+top60,59,Hokwerda's kind,Oek de Jong,3,24,56,2003-W23,5265
 top60,59,Het boek der omhelzingen,Sinan Can,1,2,2,2026-W49,93589
+top60,58,Het testament,John Grisham,5,46,56,2003-W31,2202
+top60,58,Garfield is jarig,Jim Davis,5,42,58,2003-W34,2118
+top60,58,Aarde ik hou van jou,Irene van Lippe-Biesterfeld,2,32,32,2003-W46,3755
 top60,58,Het Waterpark,Rutger Vink & Thomas van Grinsven,1,3,3,2026-W49,92765
+top60,57,De mannen van '63,M. Koolhaas & J. vd Vooren,3,34,56,2003-W09,5717
+top60,57,Hoog sensitieve personen,Elaine N. Aron,4,40,59,2003-W11,59627
+top60,57,De erfenis van Pim,Prof. Dr. Bob Smalhout,3,34,53,2003-W21,5166
+top60,57,Speurboekje voor de jonge boswachter,Frans Buissink,2,8,8,2003-W41,5719
 top60,57,Dank voor stank,Dav Pilkey,1,4,4,2026-W49,93397
+top60,56,Kokkies! het grote kinderkookboek,Joyce Huisman,5,32,51,2003-W49,60011
+top60,56,Fokke & Sukke. Het afzien van 2003,Reid,1,5,5,2003-W52,6860
 top60,56,Schaduwen over Hallingham Hall,Corina Bomann,1,5,5,2026-W49,93840
+top60,55,Te gek om los te lopen,Bram Bakker,2,26,26,2003-W14,3645
+top60,55,Achttien boeken,Sytze van der Zee,2,31,31,2003-W24,2296
 top60,55,Breken met Big Tech,Merijn de Waal & Hanneke Chin-A-Fo,1,6,6,2026-W49,93841
+top60,54,Troost,,2,28,40,2003-W13,1813
+top60,54,De ordening,Kees van Beijnum,2,32,36,2003-W43,2314
+top60,54,Zadelpijn en ander damesleed,Liza van Sambeek,2,16,52,2003-W47,55438
+top60,54,Mathilde,Tomas Ross,2,22,46,2003-W47,2311
 top60,54,Welkom in Nederland,Maite Vermeulen,1,7,7,2026-W49,93842
+top60,53,Elsevier Belasting Almanak 2003,,3,35,39,2003-W14,7127
+top60,53,Hoe overleef ik mijn eerste zoen?,Francine Oomen,2,33,33,2003-W42,32502
 top60,53,Narcis,Judith Fanto,1,8,8,2026-W49,86694
+top60,52,Windows XP,Alan Simpson,3,34,57,2003-W11,4037
+top60,52,Man van beroep,Hans Nijenhuis,2,20,50,2003-W41,2312
+top60,52,Het vaderlandse geschiedenis boek,,5,39,55,2003-W52,4101
 top60,52,Himmler in New York,Arnon Grunberg,1,9,9,2026-W49,93592
+top60,51,Een jaar als (g)een ander,Kristien Hemmerechts,4,38,56,2003-W12,5066
 top60,51,Theo in Golden,Allen Levi,1,10,10,2026-W49,91968
+top60,50,Gossip girl,Cecily von Ziegesar,3,33,58,2003-W37,2969
+top60,50,"Dag, Sinterklaasje",Jacques Vriens & Annet Schaap,3,29,45,2003-W48,32490
+top60,50,Alle auto's 2004,Jan Rooderkerk,2,34,38,2003-W49,6760
 top60,50,Finale,Michael Berg,1,11,11,2026-W49,93698
+top60,49,52 sonnetten bij het verglijden van de eeuw,Gerrit Komrij,1,12,12,2003-W06,3805
+top60,49,De overwinning,Danielle Steel,2,30,43,2003-W22,2520
 top60,49,Alex en de gemene tweelingbroer,Alex Klein & Jelmer Jepsen,1,12,12,2026-W49,92767
+top60,48,Vrienden voor het leven,Maeve Binchy,1,13,13,2003-W05,22172
+top60,48,Koud liggen,Bert Keizer,2,30,30,2003-W13,7263
 top60,48,Even simpel,Yotam Ottolenghi,1,13,13,2026-W49,92678
+top60,47,Drie ei is een paasei,Jacques Vriens & Annet Schaap,2,27,48,2003-W16,3318
+top60,47,De ondergang van een wereldorde,Karel van Wolferen,2,29,29,2003-W39,2866
+top60,47,Hoe overleef ik de brugklas?,Francine Oomen,2,36,36,2003-W42,32508
+top60,47,Hoe overleef ik mijn familie,John Cleese & Robyn Skinner,1,14,14,2003-W50,4383
 top60,47,De Zoete Zusjes stelen de show,Hanneke de Zoete,1,14,14,2026-W49,92533
+top60,46,Max & The City,Max Westerman,4,45,54,2003-W09,37960
 top60,46,De laatste gondel,Jan Brokken,1,15,15,2026-W49,93609
+top60,45,Nieuw optimisme,Jan Marijnissen,2,24,53,2003-W06,6586
+top60,45,De oesters van Nam Kee,Kees van Beijnum,3,35,52,2003-W10,3968
+top60,45,Single & Single,John le Carré,6,43,60,2003-W35,2558
+top60,45,Herfst in het bos,Vivian den Hollander & Ingrid Rietveld,1,16,16,2003-W41,3329
 top60,45,Breekpunt,David Baldacci,1,16,16,2026-W49,93704
+top60,44,Het jongensmeisje,Joost Zwagerman,1,17,17,2003-W05,4369
+top60,44,Echt Mars & Venus,John Gray,2,26,26,2003-W08,3421
 top60,44,De ongelooflijke geschiedenis,"Beatrice de Graaf, Stefan Paas & David Boogerd",1,17,17,2026-W49,92769
+top60,43,Ik ook van jou,Ronald Giphart,2,37,37,2003-W13,4277
+top60,43,De muur 4,Mart Smeets,3,42,42,2003-W28,1566
+top60,43,Trading Up (Hogerop),Candace Bushnell,2,37,42,2003-W36,5627
+top60,43,Dag van bevrijding,Andy MacNab,2,35,44,2003-W38,4645
+top60,43,Hard Gras 36,<onbekend>,3,39,53,2003-W41,1572
 top60,43,De correspondente,Virginia Evans,1,18,18,2026-W49,92113
+top60,42,The Green Mile,Stephen King,1,19,19,2003-W05,2515
+top60,42,Zonder genade,Renate Dorrestein,4,39,53,2003-W12,2828
 top60,42,Moet alles kapot?,Youp van 't Hek,1,19,19,2026-W49,93176
+top60,41,Huwelijksreis in hijab,Alison Wearing,3,29,55,2003-W09,4461
+top60,41,De nanny,Melissa Nathan,3,47,47,2003-W29,4643
+top60,41,Dolores Claiborne,Stephen King,4,47,47,2003-W33,2551
+top60,41,Een tijd van hartstocht,Danielle Steel,2,27,27,2003-W46,2574
+top60,41,De verdenking,Michael Robotham,2,34,47,2003-W51,23992
 top60,41,Het grote voorleesboek van de Zoete Zusjes,Hanneke de Zoete,1,20,20,2026-W49,93700
+top60,40,Niet spreken met de bestuurder,Gerard van Westerloo,1,21,21,2003-W19,2289
+top60,40,De Engelse Rozen,Madonna,1,21,21,2003-W39,5628
 top60,40,Veggilaine voor ieder seizoen,Ghislaine Voogd,1,21,21,2026-W49,93269
+top60,39,De Willem Ruis show,Gijs Groenteman,1,22,22,2003-W19,3977
+top60,39,De geboorte van een moeder,Daphne Deckers,6,43,58,2003-W21,39699
 top60,39,Wees een man,Dai Carter,1,22,22,2026-W49,93844
+top60,38,Dark star safari,Paul Theroux,2,33,33,2003-W18,5058
 top60,38,Het geheime bos,Maxime & Sophie,1,23,23,2026-W49,92040
+top60,37,'Vervolg ze tot in de hel',Spong & Hammerstein,1,24,24,2003-W10,5643
+top60,37,Zonsondergang in St. Tropez,Danielle Steel,2,32,53,2003-W29,2562
 top60,37,Terugkeer,Michael Berg,1,24,24,2026-W49,88049
+top60,36,Giph,Ronald Giphart,2,40,46,2003-W13,3978
+top60,36,Malocchio,Geerten Meijsing,2,30,30,2003-W38,3670
+top60,36,Dossier Baantjer,Peter Römer,2,32,32,2003-W40,3096
+top60,36,Foute mannen (en ander leed),Ildikó von Kürthy,2,43,43,2003-W45,2157
 top60,36,Taal is zeg maar echt mijn ding,Paulien Cornelisse,1,25,25,2026-W49,86724
+top60,35,De verdwenen Jozef,Elizabeth George,1,26,26,2003-W05,5031
+top60,35,Bush in oorlog,Bob Woodward,2,37,50,2003-W14,5640
+top60,35,Man en macht,Philip Rosenberg,2,42,42,2003-W39,6806
+top60,35,In koninklijke dienst,Paul Burrell,1,26,26,2003-W52,3441
 top60,35,Gül & Derksen,Johan Derksen & Lale Gül,1,26,26,2026-W49,93747
+top60,34,Wim Duisenberg,B. de Haas & C. van Lotringen,1,27,27,2003-W25,2842
+top60,34,De vergeet mij niet-sonate,Santa Montefiore,2,40,48,2003-W29,21683
+top60,34,Brandpunt,Lee Child,2,43,45,2003-W33,2561
+top60,34,Oranjebitter,Thieu Vaessen,1,27,27,2003-W39,5625
 top60,34,De Franse illusie,John Grisham,1,27,27,2026-W49,93062
+top60,33,Een hotel op het dak van de wereld,Alec le Sueur,1,28,28,2003-W05,6385
+top60,33,Vergeet mij niet,,2,41,48,2003-W13,4372
+top60,33,Omwille van de troon,Tomas Ross,3,41,59,2003-W26,2308
+top60,33,Derde legende - Robbie de Hand,Raymond E. Feist,1,28,28,2003-W37,1936
+top60,33,Paravion,Hafid Bouazza,2,37,52,2003-W45,4859
+top60,33,De meeltor,Midas Dekkers,2,40,49,2003-W45,2870
+top60,33,Waarom het leven sneller gaat als je ouder wordt,Douwe Draaisma,2,43,46,2003-W51,38648
 top60,33,Sinterklaas,Charlotte Dematons,1,28,28,2026-W49,81872
+top60,32,De witte leeuwin,Henning Mankell,2,45,45,2003-W26,41485
 top60,32,"Beloofd is beloofd, kleine panda's",Rachel Bright & Jim Field,1,29,29,2026-W49,83174
+top60,31,Als je haar maar goed zit,Josie Lloyd & Emlyn Rees,1,30,30,2003-W05,1931
+top60,31,Het geheime dagboek van premier Pim,Tjerk Westerterp,1,30,30,2003-W17,6804
+top60,31,Lord of the Rings. De reisgenoten.,J.R.R. Tolkien,2,32,32,2003-W52,1947
 top60,31,Opgeruimd staat netjes,Mick Schellens & Mark Haayema,1,30,30,2026-W49,93500
+top60,30,Het lied en de waarheid,Helga Ruebsamen,1,31,31,2003-W05,2942
+top60,30,Stegger,Charles den Tex,3,34,34,2003-W26,4769
+top60,30,Het Bernini Mysterie. Filmeditie.,Dan Brown,3,44,58,2003-W40,26378
 top60,30,Terug naar Hildegard,Susan Smit,1,31,31,2026-W49,93399
+top60,29,Hoe word ik een echte vrek?,Van Veen & Van Eeden,1,32,32,2003-W08,6892
+top60,29,Dat is waar,Menno Lievers,1,32,32,2003-W41,2310
+top60,29,Het verraad van '42,Tomas Ross,2,35,58,2003-W48,2317
+top60,29,Harry Potter en de steen der wijzen,J.K. Rowling,1,32,32,2003-W49,7307
 top60,29,Gooische chaos,Pauline Wingelaar,1,32,32,2026-W49,93597
+top60,28,Het zit op de bank en het zapt; Kan ik hem nog ru,Yvonne Kroonenberg,1,33,33,2003-W05,2863
+top60,28,50 jaar geleden 50 jaar verder,Rinus Antonisse,1,33,33,2003-W06,7106
+top60,28,De verborgen glimlach,Nicci French,1,33,33,2003-W33,4294
+top60,28,De rozenmoorden,Anna Kalman,2,45,45,2003-W43,3099
+top60,28,De minnares,Anita Shreve,1,33,33,2003-W46,4651
 top60,28,Het leven van een loser 20. Partypooper.,Jeff Kinney,1,33,33,2026-W49,91856
+top60,27,Het eindstation,Patricia Cornwell,1,34,34,2003-W05,2527
+top60,27,Zoenoffer,Karin Slaughter,3,46,56,2003-W16,24815
+top60,27,Terug naar de kust,Saskia Noort,3,50,52,2003-W36,38252
+top60,27,"O, dennenboom",Jacques Vriens & Annet Schaap,1,34,34,2003-W51,32489
+top60,27,Lord of the Rings. De terugkeer van de koning,J.R.R. Tolkien,2,35,35,2003-W52,1949
 top60,27,Claus,Jutta Chorus & Bas Blokker,1,34,34,2026-W49,93710
+top60,26,Vals,Carry Slee,2,38,58,2003-W11,82
+top60,26,No shitting in the toilet,Peter Moore,2,47,47,2003-W21,1934
+top60,26,Dwaalsporen,Henning Mankell,2,43,53,2003-W40,41487
+top60,26,De achtertuin,Jan Wolkers,1,35,35,2003-W50,2319
 top60,26,De eeuwigheid in een kort moment,Elif Shafak,1,35,35,2026-W49,93275
+top60,25,Hoezo burgemeester,Loekie van Maaren-van Balen,2,42,55,2003-W25,5157
+top60,25,De man die glimlachte,Henning Mankell,3,46,53,2003-W26,41486
+top60,25,"Brave meisjes komen in de hemel, brutale overal",Ute Ehrhardt,3,52,52,2003-W51,38650
+top60,25,Ik wou dat ik twee hondjes was,-,1,36,36,2003-W51,3808
 top60,25,Ssst! De tijger slaapt,Britta Teckentrup,1,36,36,2026-W49,29404
+top60,24,Hoogwater,Inez Flameling,2,48,48,2003-W06,1815
+top60,24,Ver na middernacht,Iris Johansen,3,51,53,2003-W31,2567
+top60,24,4 Blondes,Candace Bushnell,4,49,49,2003-W35,4452
 top60,24,Greens & Beans,Yvette van Boven,1,37,37,2026-W49,93778
+top60,23,Het huis achter de heuvel,Jenny Glanfield,1,38,38,2003-W05,6386
+top60,23,De vriendschap,Connie Palmen,3,48,48,2003-W08,42431
+top60,23,Een leven in Tibet,Dalai Lama & Nicolaas Vreeland,1,38,38,2003-W24,4364
+top60,23,Fandorin,Boris Akoenin,1,38,38,2003-W44,4772
 top60,23,Rik en Jesper en de frikandelbroodjescrisis,Rik Kleeven & Jesper Weijs,1,38,38,2026-W49,92039
+top60,22,Een hart van steen,Renate Dorrestein,1,39,39,2003-W05,2947
+top60,22,Laatste seizoen,Vonne van der Meer,2,41,41,2003-W10,2836
+top60,22,De droogte,Herman Brusselmans,2,47,53,2003-W37,4858
 top60,22,Jezus,Kader Abdolah,1,39,39,2026-W49,93514
+top60,21,De wolvenlus,Nicholas Evans,1,40,40,2003-W05,1932
+top60,21,Turkse troel,Nilgün Yerli,2,44,44,2003-W09,4255
+top60,21,Pluk van de Petteflet,Annie M.G. Schmidt,2,46,55,2003-W41,45405
 top60,21,Hèhè,Paulien Cornelisse,1,40,40,2026-W49,90633
+top60,20,Hannibal,Thomas Harris,1,41,41,2003-W05,2545
+top60,20,Multi-culti koken,Marijke Sterk,2,50,50,2003-W26,59992
 top60,20,Schiereiland,Suzanne Vermeer,1,41,41,2026-W49,93059
+top60,19,De vrouw uit duizend-en-één-nacht,Denise Zintgraff,1,42,42,2003-W05,6387
+top60,19,Nederland voor nop,Aad Struijs,1,42,42,2003-W14,6366
+top60,19,Toscane/Umbrië/de Marche,Herman Belien,1,42,42,2003-W18,2962
+top60,19,Open je hart,Dalai Lama & Nicolaas Vreeland,1,42,42,2003-W19,38644
+top60,19,Een heel jaar feest,Ellen Tijsinger,1,42,42,2003-W41,20250
+top60,19,Elisabeths dochter,Marianne Fredriksson,2,50,53,2003-W50,41272
+top60,19,Chateau Poeha & 15 andere wijnavonturen,Hans Melissen,1,42,42,2003-W50,7710
 top60,19,Drive,Christian Horner,1,42,42,2026-W49,93405
+top60,18,De Hades factor,Robert Ludlum,1,43,43,2003-W05,2521
+top60,18,"Pasta e Basta, met cd",H. Duyf,1,43,43,2003-W07,1888
+top60,18,Guinness World Records 2004,,2,52,52,2003-W49,1814
 top60,18,Co-existentie,Ethan Mollick & Alexander Klöpping,1,43,43,2026-W49,93497
+top60,17,Doodverklaard,Michael Palmer,1,44,44,2003-W05,5028
+top60,17,De correcties,Jonathan Franzen,1,44,44,2003-W19,4857
+top60,17,Engelenplaque,A.F.Th. van der Heijden,2,49,56,2003-W28,3659
 top60,17,Kettingreactie,Lee Child & Andrew Child,1,44,44,2026-W49,93502
+top60,16,Inge en Mira,Marianne Fredriksson,1,45,45,2003-W05,4367
+top60,16,Wat & hoe Spaans,,3,51,58,2003-W16,1891
+top60,16,De ontvoering van Alfred Heineken,Peter R. de Vries,2,52,54,2003-W25,3101
+top60,16,Eco Nostra,Peter Siebelt,1,45,45,2003-W30,6591
 top60,16,De ultieme soepmaker,Joy Skipper,1,45,45,2026-W49,50684
+top60,15,BM,Ed van Thijn,2,48,59,2003-W12,5260
+top60,15,De oorlog van Bush,Eric Laurent,1,46,46,2003-W14,5947
+top60,15,Het woordenboek van Vos en Haas,Sylvia Vanden Heede,1,46,46,2003-W41,1697
+top60,15,Kloon,Robin Cook,3,53,58,2003-W52,2181
 top60,15,De Grote Vriendelijke 100 en Doorlezers,Bas Maliepaard & Jaap Friso,1,46,46,2026-W49,93845
+top60,14,Geestdrift,Daniel Hecht,1,47,47,2003-W05,17699
+top60,14,Moederkruid,Carry Slee,1,47,47,2003-W06,5402
+top60,14,Hoe wil je me hebben?,Ruby Wax,1,47,47,2003-W18,6897
+top60,14,Pietje Bell 2. De jacht op de tsarenkroon,Maria Peters,2,52,52,2003-W52,1630
 top60,14,Dit wordt toch niks,Michel van Egmond,1,47,47,2026-W49,92768
+top60,13,Het huis van de zeven zusters,Elle Eggels,1,48,48,2003-W05,4360
+top60,13,Een jaar in beeld,,1,48,48,2003-W10,6450
+top60,13,Ga niet weg,Margaret Mazzantini,2,49,49,2003-W18,3494
+top60,13,Willow,Virginia Andrews,1,48,48,2003-W22,3751
+top60,13,100 jaar Tour de France,Matthijs Linnemann,1,48,48,2003-W25,6451
+top60,13,Hard gras 37,-,1,48,48,2003-W50,1602
 top60,13,De laatste namen van Lukasz,Jaap Robben,1,48,48,2026-W49,93280
+top60,12,Poes,Midas Dekkers,1,49,49,2003-W09,28175
 top60,12,Het ultieme mannenkookboek,,1,49,49,2026-W49,50657
+top60,11,Tibetaanse perziken,Carolijn Visser,1,50,50,2003-W23,5259
+top60,11,Eens in je leven,Danielle Steel,1,50,50,2003-W46,2532
 top60,11,Pak de regie,Astrid Holleeder,1,50,50,2026-W49,93779
+top60,10,Red Dragon,Thomas Harris,1,51,51,2003-W06,2565
+top60,10,Handbagage,Peter van Straaten,2,55,57,2003-W25,4376
+top60,10,Zwarte zondag,Thomas Harris,1,51,51,2003-W33,2564
+top60,10,De aardbeibeet,Barbara Voors,1,51,51,2003-W39,4767
 top60,10,Bravoer,Tobias Camman,1,51,51,2026-W49,93699
+top60,9,Liefde en schaduw,Isabel Allende,1,52,52,2003-W06,4368
+top60,9,Publieke werken,Thomas Rosenboom,1,52,52,2003-W12,1789
+top60,9,Het Achterhuis,Anne Frank,1,52,52,2003-W20,42299
+top60,9,Ik wil een vent!,India Knight,3,57,57,2003-W32,2162
+top60,9,Allerzielen,Cees Nooteboom,2,54,59,2003-W52,5048
 top60,9,Juf Braaksel en de briljante wisseltruc,Carry Slee,1,52,52,2026-W49,92593
+top60,8,Zeven jaar in Tibet,Heinrich Harrer,1,53,53,2003-W05,2952
+top60,8,Verkeerd spoor,Kees Wessels,1,53,53,2003-W13,1577
+top60,8,Door de pijngrens,Lance Armstrong,1,53,53,2003-W32,3419
+top60,8,De avonden 2,Gerard Reve & Dick Matena,1,53,53,2003-W36,2298
 top60,8,Gruffaloma,Julia Donaldson,1,53,53,2026-W49,92770
+top60,7,Dochter van Eva,Carry Slee,1,54,54,2003-W06,4855
+top60,7,Nieuw cultureel woordenboek,<onbekend>,1,54,54,2003-W46,4296
 top60,7,100 tapas & andere creatieve hapjes,,1,54,54,2026-W49,78715
+top60,6,Het kantoor,Peter van Straaten,1,55,55,2003-W05,4361
+top60,6,Een weg door de bergen,Elizabeth McGregor,1,55,55,2003-W06,3289
+top60,6,The Lord of the Rings. De terugkeer vd koning,J.R.R. Tolkien,1,55,55,2003-W07,1930
+top60,6,De bijbel volgens Nicolaas Matsier,Nicolaas Matsier,1,55,55,2003-W14,2293
+top60,6,Acht jaargetijden,Nilgün Yerli,2,57,59,2003-W37,4258
+top60,6,Ondergang van de Batavia,Mike Dash,1,55,55,2003-W44,3655
+top60,6,"David Beckham, mijn verhaal",David Beckham,1,55,55,2003-W48,2177
+top60,6,Oosters koken,"Schreuders, J.",1,55,55,2003-W49,59985
+top60,6,Hoezo crisis,Loesje,3,58,58,2003-W50,2185
+top60,6,Een kindje voor Prinsje Alexander,Busser & Schröder,1,55,55,2003-W51,3262
 top60,6,Legendarische liefde,Melianthe Nicolai & Joost Boormans,1,55,55,2026-W49,93847
+top60,5,Raad eens hoeveel ik van je hou,Sam MacBratney,1,56,56,2003-W08,49919
+top60,5,De beer en de draak,Tom Clancy,1,56,56,2003-W22,2176
+top60,5,Heb mij lief,Josie Lloyd & Emlyn Rees,2,57,57,2003-W23,3667
+top60,5,Ontsnapt aan de hel,Samira Bellil,1,56,56,2003-W33,7144
+top60,5,De partner,John Grisham,1,56,56,2003-W34,2142
+top60,5,Multatuli,Dik van der Meulen,1,56,56,2003-W47,6486
 top60,5,De oorlog die we moeten winnen,Tommy Wieringa & Jaap Scholten,1,56,56,2026-W49,93848
+top60,4,De bezoeker,Lee Child,1,57,57,2003-W05,2523
+top60,4,Het is allemaal de schuld van Joden en Amerikanen,"Vermaat, E.",1,57,57,2003-W09,6592
+top60,4,Saddam. Biografie van een dictator,Con Coughlin,1,57,57,2003-W14,7205
+top60,4,"Lelieblank, scharlakenrood",Michel Faber,2,58,58,2003-W23,6244
+top60,4,De theeroos,Jennifer Donnelly,1,57,57,2003-W29,3292
+top60,4,The Lord of the Rings. De reisgenoten,J.R.R. Tolkien,2,58,58,2003-W36,1929
+top60,4,Woordenlijst Nederlandse taal,,1,57,57,2003-W37,7291
 top60,4,Job en Bob - De grootste hit van het heelal,Job Dutchtuber & Peter Nilsson,1,57,57,2026-W49,93603
+top60,3,Op dood en leven,Huub Oosterhuis,1,58,58,2003-W13,3061
+top60,3,Margriet kookboek,Sonja van de Rhoer,2,59,59,2003-W22,32432
+top60,3,Jip en Janneke,Annie M.G. Schmidt en Fiep Westendorp,1,58,58,2003-W22,45082
+top60,3,De treinreiziger,Christopher Portway,1,58,58,2003-W24,4377
+top60,3,Het Amsterdam boek,Mariëlle Hageman,1,58,58,2003-W25,7118
+top60,3,De rode kamer,Nicci French,1,58,58,2003-W31,38369
+top60,3,Gevallen meisjes,Ingrid Black,1,58,58,2003-W51,4300
 top60,3,Het slimme schaap,Jeroen Smit,1,58,58,2026-W49,93787
+top60,2,De ontvoering van Alfred Heineken,Peter R. de Vries,1,59,59,2003-W07,3093
+top60,2,De hufter op het witte paard,Ildikó von Kürthy,1,59,59,2003-W15,2160
+top60,2,Zwart huis,Stephen King,1,59,59,2003-W36,2547
+top60,2,Gran Café Boulevard,Tomas Lieske,1,59,59,2003-W39,1778
+top60,2,Elke seconde telt,Lance Armstrong,2,60,60,2003-W45,3430
 top60,2,Mila en de slimme smaragd,Djamila & Daniëlle Bakhuis,1,59,59,2026-W49,93781
+top60,1,In opdracht van Bin Laden,Gérard de Villiers,1,60,60,2003-W10,5030
+top60,1,De aflossing,Terry Goodkind,1,60,60,2003-W15,2530
+top60,1,Prooi,Michael Crichton,1,60,60,2003-W19,2553
+top60,1,Een huis waar alles woont,Huub Oosterhuis,1,60,60,2003-W20,5642
+top60,1,Een flinterdun geheim,Robert Goddard,1,60,60,2003-W25,5174
+top60,1,De herrezen moordenaar,Mary Higgins Clark,1,60,60,2003-W40,2556
+top60,1,Odessa Star,Herman Koch,1,60,60,2003-W47,5269
 top60,1,Al het blauw van de hemel,Mélissa Da Costa,1,60,60,2026-W49,83208
