@@ -21,6 +21,8 @@
   --ok-soft: #d7ebdd;
   --want: #8a5a12;
   --want-soft: #f3e6cc;
+  --wish: #2f5f8f;
+  --wish-soft: #d9e5f2;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -36,6 +38,8 @@
     --ok-soft: #1c3526;
     --want: #e0b062;
     --want-soft: #3a2f1b;
+    --wish: #7fb0e3;
+    --wish-soft: #1d2b3a;
     color-scheme: dark;
   }
 }
@@ -114,6 +118,11 @@ ol.list { list-style: none; margin: 0; padding: 0; }
 .act .read[aria-pressed="true"] { color: var(--ok); border-color: var(--ok); background: var(--ok-soft); }
 .act .want[aria-pressed="true"] { color: var(--want); border-color: var(--want); background: var(--want-soft); }
 .act .fav[aria-pressed="true"] { color: var(--ribbon); border-color: var(--ribbon); background: var(--ribbon-soft); }
+.act .wish[aria-pressed="true"] { color: var(--wish); border-color: var(--wish); background: var(--wish-soft); }
+.wishbar { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin: 1rem 0 0; color: var(--muted); font-size: .9rem; }
+.wishbar[hidden] { display: none; }
+.wishbar button { font: 600 .85rem/1 "Figtree", sans-serif; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: .55rem .9rem; cursor: pointer; }
+.wishbar #wishTot { color: var(--ink); font-weight: 600; }
 .more { display: block; margin: 1.5rem auto 0; font: 600 .95rem/1 "Figtree", sans-serif; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: .75rem 1.4rem; cursor: pointer; }
 .more[hidden] { display: none; }
 
@@ -171,6 +180,7 @@ footer .credit { flex-basis: 100%; }
     <div class="seg" role="group" aria-label="Weergave">
       <button data-mode="week" aria-pressed="true">Weeklijst</button>
       <button data-mode="total" aria-pressed="false">Totaalstand</button>
+      <button data-mode="wish" aria-pressed="false">Wishlist <span id="wishN"></span></button>
     </div>
     <input class="search" type="search" placeholder="Zoek titel of auteur" aria-label="Zoek titel of auteur">
     <div class="filters">
@@ -183,6 +193,7 @@ footer .credit { flex-basis: 100%; }
           <option value="read">Gelezen</option>
           <option value="want">Wil ik lezen</option>
           <option value="fav">Favorieten</option>
+          <option value="wish">Op mijn wishlist</option>
         </select>
       </label>
       <label>Sorteer op
@@ -199,13 +210,19 @@ footer .credit { flex-basis: 100%; }
   </div>
 
   <main>
+    <div class="wishbar" id="wishBar" hidden>
+      <span id="wishTot"></span>
+      <button id="wishCopy">Kopieer wishlist</button>
+      <button id="wishDl">Download als tekst</button>
+      <span id="wishMsg" role="status"></span>
+    </div>
     <p class="status" id="status">Lijsten laden…</p>
     <ol class="list" id="list"></ol>
     <button class="more" id="more" hidden></button>
   </main>
 
   <footer>
-    <span>Wat je gelezen hebt, wilt lezen of favoriet maakte, wordt in deze browser bewaard.</span>
+    <span>Wat je gelezen hebt, wilt lezen, favoriet maakte of op je wishlist zette, wordt in deze browser bewaard.</span>
     <button id="exportBtn">Back-up downloaden</button>
     <label class="btn">Back-up terugzetten<input type="file" id="importFile" accept="application/json" hidden></label>
     <span class="credit">Bron: De Bestseller 60 (debestseller60.nl). Plaats 1 krijgt evenveel punten als de lijst lang is.</span>
@@ -234,7 +251,7 @@ const today = new Date().toISOString().slice(0, 10);
 function loadStore() {
   let s; try { s = JSON.parse(localStorage.getItem(KEY)); } catch {}
   s = s || {};
-  return { read: s.read || {}, want: s.want || {}, fav: s.fav || {} };
+  return { read: s.read || {}, want: s.want || {}, fav: s.fav || {}, wish: s.wish || {} };
 }
 function saveStore() {
   try { localStorage.setItem(KEY, JSON.stringify(store)); } catch {}
@@ -256,6 +273,7 @@ function statusMatch(id) {
     case "unread": return !store.read[id];
     case "want": return !!store.want[id];
     case "fav": return !!store.fav[id];
+    case "wish": return !!store.wish[id];
     default: return true;
   }
 }
@@ -316,6 +334,9 @@ function render() {
   const c = site.charts[state.chart];
   $("#weekWrap").hidden = state.mode !== "week";
   $("#pyWrap").hidden = state.mode !== "total";
+  $("#wishBar").hidden = state.mode !== "wish";
+  $("#wishMsg").textContent = "";
+  tekenWishTeller();
   const naam = site.names?.[state.chart] || state.chart;
 
   let base;
@@ -326,6 +347,11 @@ function render() {
     ids.forEach((id, i) => { if (id) base.push({ id, pos: i + 1, prev: prev[id], hasPrev: wi > 0 }); });
     const w = c.weeks[wi];
     $("#sub").textContent = `${naam}, ${weekLabel(w).toLowerCase()} ${w.slice(0, 4)}`;
+  } else if (state.mode === "wish") {
+    base = wishRows();
+    $("#sub").textContent = base.length
+      ? `Mijn wishlist: ${base.length} ${base.length === 1 ? "boek" : "boeken"}`
+      : "Mijn wishlist";
   } else {
     const tot = totalsFor(state.chart, state.py);
     base = tot.rows.map((r, i) => ({ ...r, pos: i + 1 }));
@@ -345,7 +371,10 @@ function render() {
   $("#fReset").hidden = !(q || state.status || state.sort !== "pos");
   $("#fCount").textContent = rows.length === base.length ? `${nf.format(base.length)} boeken` : `${nf.format(rows.length)} van ${nf.format(base.length)} boeken`;
   $("#status").hidden = rows.length > 0;
-  $("#status").textContent = "Geen boeken die aan deze filters voldoen.";
+  $("#status").textContent = state.mode === "wish" && !base.length
+    ? LEGE_WISHLIST
+    : "Geen boeken die aan deze filters voldoen.";
+  if (state.mode === "wish") tekenWishTotaal(rows);
 
   view = { rows, shown: 0, byId: new Map(rows.map(r => [r.id, r])) };
   $("#list").innerHTML = "";
@@ -373,6 +402,8 @@ function rowHtml(r) {
     }
     const n = wekenTotNu(state.chart, r.id, state.weekIdx);
     meta += `<span>${n} ${n === 1 ? "week" : "weken"} in de lijst</span>`;
+  } else if (r.points == null) {
+    meta += `<span>Niet in deze lijst</span>`;
   } else {
     meta += `<span>${nf.format(r.points)} punten</span><span>${r.weeks} ${r.weeks === 1 ? "week" : "weken"} in de lijst</span><span>Hoogste plaats ${r.best}</span>`;
   }
@@ -385,7 +416,7 @@ function rowHtml(r) {
     [`https://www.goodreads.com/search?q=${zoek}`, "Goodreads"],
     b.hebban ? [b.hebban, "Hebban"] : null,
   ].filter(Boolean).map(([u, t]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`).join("");
-  const read = !!store.read[r.id], want = !!store.want[r.id], fav = !!store.fav[r.id];
+  const read = !!store.read[r.id], want = !!store.want[r.id], fav = !!store.fav[r.id], wish = !!store.wish[r.id];
   return `<li class="book" data-id="${esc(r.id)}">
     <div class="cover">
       ${b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'blank'}))">` : `<span class="blank"></span>`}
@@ -409,6 +440,7 @@ function rowHtml(r) {
       <button class="read" data-st="read" aria-pressed="${read}">${read ? "✓ Gelezen" : "Gelezen"}</button>
       <button class="want" data-st="want" aria-pressed="${want}">${want ? "★ Wil ik lezen" : "Wil ik lezen"}</button>
       <button class="fav" data-st="fav" aria-pressed="${fav}">${fav ? "♥ Favoriet" : "♡ Favoriet"}</button>
+      <button class="wish" data-st="wish" aria-pressed="${wish}">${wish ? "🎁 Op wishlist" : "Op wishlist"}</button>
     </div>
   </li>`;
 }
@@ -417,10 +449,16 @@ function refreshRow(id) {
   const li = document.querySelector(`#list li[data-id="${CSS.escape(id)}"]`);
   const r = view.byId.get(id);
   if (!li || !r) return;
-  if (state.status && !statusMatch(id)) {
+  tekenWishTeller();
+  if ((state.status && !statusMatch(id)) || (state.mode === "wish" && !store.wish[id])) {
     li.remove();
     view.rows = view.rows.filter(x => x.id !== id); view.shown--; view.byId.delete(id);
     $("#fCount").textContent = `${nf.format(view.rows.length)} boeken na filter`;
+    if (state.mode === "wish") {
+      tekenWishTotaal(view.rows);
+      $("#sub").textContent = view.rows.length ? `Mijn wishlist: ${view.rows.length} ${view.rows.length === 1 ? "boek" : "boeken"}` : "Mijn wishlist";
+      if (!view.rows.length) { $("#status").hidden = false; $("#status").textContent = Object.keys(store.wish).length ? "Geen boeken die aan deze filters voldoen." : LEGE_WISHLIST; }
+    }
     return;
   }
   const open = !li.querySelector(".more-info").hidden;
@@ -430,6 +468,51 @@ function refreshRow(id) {
     n.querySelector(".more-info").hidden = false; n.querySelector(".title").setAttribute("aria-expanded", "true");
   }
 }
+
+/* Wishlist */
+const LEGE_WISHLIST = "Je wishlist is nog leeg. Klik bij een boek op \"Op wishlist\" om het hier te zien.";
+// Alle boeken op je wishlist, met hun totaalstand in de gekozen lijst (meest recent toegevoegd eerst)
+function wishRows() {
+  const ids = Object.keys(store.wish);
+  const tot = new Map(totalsFor(state.chart, "").rows.map(r => [r.id, r]));
+  const volgorde = id => typeof store.wish[id] === "string" ? store.wish[id] : "";
+  ids.sort((a, b) => volgorde(b).localeCompare(volgorde(a)) || fold(book(a).title).localeCompare(fold(book(b).title), "nl"));
+  return ids.map((id, i) => ({ ...(tot.get(id) || { id }), pos: i + 1 }));
+}
+function prijs(id) {
+  const m = String(book(id).price || "").replace(",", ".").match(/\d+(\.\d+)?/);
+  return m ? parseFloat(m[0]) : null;
+}
+const eur = n => n.toLocaleString("nl-BE", { style: "currency", currency: "EUR" });
+function tekenWishTeller() {
+  const n = Object.keys(store.wish).length;
+  $("#wishN").textContent = n ? `(${n})` : "";
+}
+function tekenWishTotaal(rows) {
+  const prijzen = rows.map(r => prijs(r.id));
+  const som = prijzen.reduce((s, p) => s + (p || 0), 0), zonder = prijzen.filter(p => p == null).length;
+  $("#wishTot").textContent = rows.length
+    ? `Samen ongeveer ${eur(som)}` + (zonder ? ` (${zonder} zonder prijs)` : "")
+    : "";
+  $("#wishCopy").disabled = $("#wishDl").disabled = !rows.length;
+}
+function wishTekst() {
+  const regels = view.rows.map(r => {
+    const b = book(r.id);
+    const extra = [b.isbn ? `ISBN ${b.isbn}` : "", b.price ? b.price : ""].filter(Boolean).join(", ");
+    return `- ${b.title || r.id}${b.author ? `, ${b.author}` : ""}${extra ? ` (${extra})` : ""}`;
+  });
+  return `Mijn wishlist (${new Date().toLocaleDateString("nl-BE", { day: "numeric", month: "long", year: "numeric" })})\n\n${regels.join("\n")}\n`;
+}
+$("#wishCopy").onclick = async () => {
+  try { await navigator.clipboard.writeText(wishTekst()); $("#wishMsg").textContent = "Gekopieerd. Je kunt de lijst nu plakken in een bericht of mail."; }
+  catch { $("#wishMsg").textContent = "Kopiëren lukte niet in deze browser. Gebruik \"Download als tekst\"."; }
+};
+$("#wishDl").onclick = () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([wishTekst()], { type: "text/plain;charset=utf-8" }));
+  a.download = `wishlist-${today}.txt`; a.click(); URL.revokeObjectURL(a.href);
+};
 
 /* Gebeurtenissen */
 $("#fChart").onchange = e => { state.chart = e.target.value; fillWeeks(); render(); };
@@ -455,7 +538,7 @@ $("#list").onclick = e => {
   const st = e.target.closest("[data-st]");
   if (st) {
     const k = st.dataset.st;
-    if (store[k][id]) delete store[k][id]; else store[k][id] = 1;
+    if (store[k][id]) delete store[k][id]; else store[k][id] = k === "wish" ? new Date().toISOString() : 1;
     if (k === "read" && store.read[id]) delete store.want[id];   // gelezen = niet meer op je leeslijst
     saveStore(); refreshRow(id); return;
   }
@@ -486,7 +569,7 @@ $("#importFile").onchange = async e => {
   const f = e.target.files[0]; if (!f) return;
   try {
     const s = JSON.parse(await f.text());
-    store = { read: s.read || {}, want: s.want || {}, fav: s.fav || {} }; saveStore(); render();
+    store = { read: s.read || {}, want: s.want || {}, fav: s.fav || {}, wish: s.wish || {} }; saveStore(); render();
     alert("Back-up teruggezet.");
   } catch { alert("Dit bestand is geen geldige back-up."); }
   e.target.value = "";
@@ -651,7 +734,7 @@ function maakSync({ standaardRepo, lokaleSleutel, haal, zet, teken, bestand = "m
 var vinkjesSync = maakSync({
   standaardRepo: "bestseller60-tracker", lokaleSleutel: KEY,
   haal: () => store,
-  zet: v => { store = { read: v.read || {}, want: v.want || {}, fav: v.fav || {} }; saveStore(); },
+  zet: v => { store = { read: v.read || {}, want: v.want || {}, fav: v.fav || {}, wish: v.wish || {} }; saveStore(); },
   teken: () => render(),
 });
 </script>

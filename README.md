@@ -27,6 +27,13 @@ culinair) zet je aan met `"actief": True` bovenaan `bestseller60.py`.
 
 ## Website
 
-Per boek kun je aanduiden: gelezen, wil ik lezen, favoriet. Dat wordt in je browser bewaard;
-met "Back-up downloaden" zet je het over naar een ander toestel.
+Per boek kun je aanduiden: gelezen, wil ik lezen, favoriet, op wishlist. Dat wordt in je browser bewaard;
+met "Back-up downloaden" zet je het over naar een ander toestel. Met "Vinkjes delen" en een GitHub-sleutel
+(fine-grained, alleen "Contents: Read and write" op deze repo) staan ze in `mijn/vinkjes.json` en ziet elk toestel dezelfde vinkjes.
+
+### Wishlist
+
+Met "Op wishlist" zet je een boek op je wishlist (los van "Wil ik lezen": bijvoorbeeld boeken die je wilt kopen of krijgen).
+Het tabblad "Wishlist" toont al die boeken, nieuwste eerst, met de geschatte totaalprijs. Met "Kopieer wishlist"
+of "Download als tekst" krijg je de lijst met titel, auteur, ISBN en prijs, klaar om door te sturen.
 Het zoekadres van de bib-knop staat bovenaan het script in `index.html` (`BIB_URL`).
