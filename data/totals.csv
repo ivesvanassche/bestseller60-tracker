@@ -11,7 +11,7 @@ top60,7245,De Camino,Anya Niewierra,191,1,57,2026-W32,76697
 top60,7213,Omringd door idioten,Thomas Erikson,161,3,34,2025-W26,74868
 top60,7208,De Da Vinci Code,Dan Brown,135,1,53,2009-W22,17753
 top60,7055,Master Your Mindset,Michael Pilarczyk,211,3,50,2024-W38,62145
-top60,6994,Al het blauw van de hemel,Mélissa Da Costa,140,1,16,2026-W51,83208
+top60,7036,Al het blauw van de hemel,Mélissa Da Costa,141,1,19,2026-W52,83208
 top60,6938,Het Bernini Mysterie. Filmeditie.,Dan Brown,146,1,41,2009-W26,26378
 top60,6768,De zeven zussen. Storm.,Lucinda Riley,181,2,49,2023-W37,68212
 top60,6641,De meeste mensen deugen,Rutger Bregman,155,1,47,2022-W38,63263
@@ -106,8 +106,8 @@ top60,2720,The Secret. Nederlandse editie,Rhonda Byrne,64,3,50,2008-W40,19171
 top60,2701,Jamie in 30 minuten,Jamie Oliver,88,3,37,2012-W52,19424
 top60,2688,Lieve mama,Esther Verhoef,74,1,50,2017-W34,42753
 top60,2676,Kieft,Michel van Egmond,61,1,44,2015-W37,60288
+top60,2675,Het ultieme geheim,Dan Brown,56,1,36,2026-W52,86443
 top60,2666,Ik was twaalf en ik fietste naar school,Sabine Dardenne,84,12,51,2007-W11,53041
-top60,2650,Het ultieme geheim,Dan Brown,55,1,54,2026-W40,86443
 top60,2647,De Zoete Zusjes moppenboek,Hanneke de Zoete,75,1,60,2024-W48,75516
 top60,2636,Ikigai,Francesc Miralles en Héctor García,87,9,48,2019-W12,22441
 top60,2633,Een schitterend gebrek,Arthur Japin,85,5,53,2006-W23,34197
@@ -189,7 +189,7 @@ top60,1704,Verloren,Nicci French,42,1,49,2014-W33,38625
 top60,1699,Char. Het medium,Char Margolis & Alicia Tisdale,56,2,53,2006-W02,19319
 top60,1696,Cruise,Suzanne Vermeer,54,5,49,2014-W31,67028
 top60,1694,De bakkersdochter,Sarah McCoy,52,2,53,2018-W04,22588
-top60,1675,Onthoud dit altijd,Charlie Mackesy,48,2,52,2026-W40,89169
+top60,1680,Onthoud dit altijd,Charlie Mackesy,49,2,56,2026-W52,89169
 top60,1653,Meisje met negen pruiken,Sophie van der Stap,49,5,41,2011-W08,42119
 top60,1637,Schaduwzuster,Simone van der Vlugt,49,6,42,2012-W18,38431
 top60,1622,It Ends With Us,Colleen Hoover,52,8,45,2023-W39,76636
@@ -210,6 +210,7 @@ top60,1558,Een haas in huis,Chloe Dalton,41,3,50,2026-W40,89652
 top60,1549,De eeuw van mijn vader,Geert Mak,52,10,45,2007-W13,44329
 top60,1537,Fortuna's kinderen,Annejet van der Zijl,35,1,58,2022-W23,52001
 top60,1534,De mensen die weggingen,Nicci French,38,1,60,2005-W10,4289
+top60,1527,De zwevende wereld,Annejet van der Zijl,34,2,12,2026-W52,88587
 top60,1522,Jamie in 15 minuten,Jamie Oliver,39,4,56,2014-W01,19505
 top60,1516,Mijn verhaal,Michelle Obama,36,1,50,2019-W30,51742
 top60,1510,De claim,John Grisham,36,1,25,2006-W14,2159
@@ -220,13 +221,12 @@ top60,1504,Design Your Own Life,Michael Pilarczyk,46,1,60,2025-W09,83054
 top60,1503,Het voedselzandloperkookboek,Pauline Weuring & Kris Verburgh,41,3,34,2015-W03,36263
 top60,1501,Koud bloed,Tess Gerritsen,46,9,56,2008-W37,40275
 top60,1498,Het recht op terugkeer,Leon de Winter,33,2,42,2009-W04,24616
+top60,1492,Takkie,Annie M.G. Schmidt en Fiep Westendorp,90,21,54,2026-W52,45436
 top60,1491,Nirwana,Tommy Wieringa,34,2,55,2024-W20,81480
 top60,1488,Kwetsbaar,Tatiana de Rosnay,37,6,51,2011-W39,48596
 top60,1486,Daglicht,Marion Pauw,39,2,41,2013-W24,38533
 top60,1486,Hoe overleef ik alles wat ik niemand vertel?,Francine Oomen,31,1,37,2024-W31,81374
-top60,1485,Takkie,Annie M.G. Schmidt en Fiep Westendorp,89,21,53,2026-W47,45436
 top60,1484,De 100 leukste dagjes weg voor pensionado's,Marlou Jacobs & Godfried van Loo,72,13,56,2026-W28,85816
-top60,1478,De zwevende wereld,Annejet van der Zijl,33,2,57,2026-W16,88587
 top60,1474,Debet,Saskia Noort,47,2,48,2015-W03,31912
 top60,1471,Blauwe maandag,Nicci French,37,1,59,2012-W44,38426
 top60,1467,Steve Jobs. De biografie,Walter Isaacson,40,1,41,2013-W01,13861
@@ -245,6 +245,7 @@ top60,1436,Oroppa,Safae el Khannoussi,39,1,49,2025-W36,84846
 top60,1433,Après-ski,Suzanne Vermeer,37,3,53,2012-W08,23707
 top60,1431,De Hongerspelen,Suzanne Collins,37,2,56,2014-W03,14006
 top60,1420,Nu of nooit,Dai Carter,51,2,59,2023-W31,74834
+top60,1420,Theo in Golden,Allen Levi,27,1,5,2026-W52,91968
 top60,1408,Ripper,Isabel Allende,37,3,56,2015-W30,33177
 top60,1408,Het einde van de eenzaamheid,Benedict Wells,38,2,56,2018-W36,33778
 top60,1405,Het laatste offer,Simone van der Vlugt,37,3,42,2008-W20,38137
@@ -257,7 +258,6 @@ top60,1372,Kreukherstellend,Rita Spijker,43,17,21,2011-W20,69916
 top60,1367,Spotgaai,Suzanne Collins,40,6,60,2014-W09,14010
 top60,1365,De thuiskomst,Anna Enquist,46,5,49,2011-W05,37939
 top60,1365,Bella Italia,Suzanne Vermeer,43,1,55,2015-W34,67087
-top60,1364,Theo in Golden,Allen Levi,26,1,5,2026-W51,91968
 top60,1355,Bezeten van mij,Nicci French,59,14,53,2011-W36,38368
 top60,1354,Het dossier,Anya Niewierra,72,21,52,2025-W37,82087
 top60,1351,Herfstlied,Simone van der Vlugt,35,1,56,2010-W23,38272
@@ -341,6 +341,7 @@ top60,1177,De verborgen belofte,Lucinda Riley,32,1,18,2025-W20,84046
 top60,1176,Gezond(er) met dokter Elise,Elise Janssen,29,1,45,2026-W07,87082
 top60,1173,De verwarde cavia - Terug op kantoor,Paulien Cornelisse,32,3,42,2026-W43,85558
 top60,1171,Mocro maffia,Wouter Laumans en Marijn Schrijver,46,10,39,2019-W40,51492
+top60,1170,De correspondente,Virginia Evans,26,8,10,2026-W52,92113
 top60,1165,De tolk van Java,Alfred Birney,25,1,38,2021-W34,41958
 top60,1160,Agneta's erfenis,Corina Bomann,50,17,59,2021-W35,23087
 top60,1159,Pessimisme kun je leren!,Lévi Weemoedt,27,1,42,2020-W02,37005
@@ -360,6 +361,7 @@ top60,1136,De Cock en de gebrandmerkte doden,Baantjer,26,1,48,2004-W40,3091
 top60,1136,Mijn zoon heeft een seksleven…,Renate Dorrestein,31,2,52,2007-W36,28023
 top60,1135,Zeezicht,Linda van Rijn,39,15,34,2018-W36,70035
 top60,1133,Lion. Mijn lange weg naar huis.,Saroo Brierley,36,18,42,2017-W40,22477
+top60,1133,Narcis,Judith Fanto,48,4,6,2026-W52,86694
 top60,1132,De Cock en geen excuus voor moord,Baantjer,24,1,55,2004-W11,3083
 top60,1131,De gekwelde man,Henning Mankell,33,3,47,2012-W12,41636
 top60,1129,Als het zaterdag wordt,Nicci French,26,1,60,2017-W20,31911
@@ -369,7 +371,6 @@ top60,1124,Het leven is wél leuk,Youp van 't Hek,28,1,60,2006-W21,58759
 top60,1122,Dit wordt jouw jaar,Ben Tiggelaar,36,5,39,2014-W04,62087
 top60,1121,De zeven zussen. Atlas.,Lucinda Riley & Harry Whittaker,23,1,53,2023-W52,79061
 top60,1120,Het leven van een loser 10. Ff offline.,Jeff Kinney,29,2,50,2016-W52,31013
-top60,1119,De correspondente,Virginia Evans,25,8,14,2026-W51,92113
 top60,1117,De logica van geluk,Mo Gawdat,29,2,47,2018-W17,73593
 top60,1116,P.S. Ik hou van je,Cecelia Ahern,41,14,47,2011-W34,42385
 top60,1116,De vliegenvanger,Ravelli,33,6,60,2012-W39,62547
@@ -387,6 +388,7 @@ top60,1097,Een goede raad,J.K. Rowling,36,4,57,2015-W38,22272
 top60,1093,Hartjeuk & zieleczeem,Youp van 't Hek,24,3,28,2005-W16,6732
 top60,1091,Nederland,Charlotte Dematons,27,4,47,2013-W16,49710
 top60,1091,Het lied van ooievaar en dromedaris,Anjet Daanje,39,2,51,2025-W12,76475
+top60,1091,Terugkeer,Michael Berg,27,7,14,2026-W52,88049
 top60,1089,Hittegolf,Suzanne Vermeer,27,3,60,2019-W31,67402
 top60,1088,De mannentester,Heleen van Royen,33,1,54,2011-W08,52917
 top60,1084,Je bent wat je doet,Ray Klaassens,27,3,54,2026-W11,88659
@@ -394,7 +396,6 @@ top60,1082,Armoede uitgelegd aan mensen met geld,Tim 'S Jongers,33,2,54,2025-W09
 top60,1081,De afperser,John Grisham,40,6,58,2013-W32,66801
 top60,1081,De Zoete Zusjes zoeken een schat,Hanneke de Zoete,56,2,48,2022-W42,40057
 top60,1080,De waarheid over de zaak Harry Quebert,Joël Dicker,33,1,52,2014-W37,25281
-top60,1078,Narcis,Judith Fanto,47,4,7,2026-W51,86694
 top60,1077,De greppel,Herman Koch,23,4,17,2017-W15,31948
 top60,1076,Het South Beach dieet,Arthur Agatston,35,9,56,2005-W34,32445
 top60,1076,Het leven van een loser 11. Drie keer niks.,Jeff Kinney,29,2,58,2017-W52,31073
@@ -419,7 +420,6 @@ top60,1051,Flavour,Yotam Ottolenghi,27,2,51,2021-W19,58331
 top60,1050,De brief voor de Koning,Tonke Dragt,26,1,46,2022-W08,63402
 top60,1048,Als dromen fluisteren,Mélissa Da Costa,29,1,52,2026-W36,90453
 top60,1047,Sneeuwwit,Samuel Bjørk,40,5,58,2022-W37,74604
-top60,1044,Terugkeer,Michael Berg,26,7,11,2026-W51,88049
 top60,1043,De Safari,Rutger Vink & Thomas van Grinsven,29,1,60,2025-W30,84855
 top60,1043,Comfort,Yotam Ottolenghi,25,2,43,2026-W01,84911
 top60,1040,Waarom mannen maar één ding tegelijk kunnen …,Allan & Barbara Pease,34,9,55,2004-W27,3424
@@ -463,14 +463,15 @@ top60,976,Morele ambitie,Rutger Bregman,28,1,30,2025-W07,83272
 top60,974,Dagboek van een poes,Remco Campert,30,7,56,2011-W40,24948
 top60,972,Op de man af,Jane Fallon,41,6,56,2010-W35,35238
 top60,971,Strandfeest,Suzanne Vermeer,23,1,58,2023-W40,80048
+top60,971,Het ultieme mannenkookboek,,36,12,49,2026-W52,50657
 top60,961,De Cock en de broeders van de haat,Baantjer,23,1,51,2005-W40,3106
 top60,960,De Zoete Zusjes lossen het op,Hanneke de Zoete,29,2,60,2024-W05,79882
 top60,959,Gebroken licht,Kim Edwards,30,4,40,2011-W37,34479
-top60,959,Het ultieme mannenkookboek,,35,12,56,2026-W51,50657
 top60,958,Vertroostingen,Dirk de Wachter,20,1,49,2023-W19,78735
 top60,956,De zeven vinkjes,Joris Luyendijk,29,2,53,2022-W36,75286
 top60,954,De mens is een plofkip,Teun van de Keuken,24,5,54,2024-W39,83600
 top60,953,My way,Monica Geuze,19,2,56,2017-W38,19786
+top60,950,In het kort,Paulien Cornelisse,26,4,47,2026-W52,89439
 top60,949,Aan het einde van de oorlog,Bert Natter,22,1,45,2026-W40,86460
 top60,948,Over de liefde,Doeschka Meijsing,28,4,43,2009-W13,18714
 top60,948,Tikkop,Adriaan van Dis,28,2,58,2012-W12,46826
@@ -486,7 +487,6 @@ top60,939,Taal voor de leuk,Paulien Cornelisse,24,2,46,2019-W15,63007
 top60,937,Het duister dat ons scheidt,Renate Dorrestein,21,6,54,2003-W40,2835
 top60,937,Gespleten,Karin Slaughter,26,1,49,2020-W20,68772
 top60,936,Contract,Lars Kepler,35,11,53,2012-W38,25190
-top60,936,In het kort,Paulien Cornelisse,25,4,55,2026-W46,89439
 top60,935,De dag van de doden,Nicci French,22,1,60,2018-W38,31943
 top60,934,Phileine zegt sorry,Ronald Giphart,27,3,45,2005-W05,4362
 top60,934,"Mam, vertel eens…",Elma van Vliet,33,5,10,2021-W19,14883
@@ -562,6 +562,7 @@ top60,856,Het groene boekje,,25,2,57,2006-W40,15613
 top60,856,Ik stond laatst voor een poppenkraam,Lucie Mosterd,31,16,57,2009-W41,54257
 top60,856,Heeft iemand Charlotte Salter gezien?,Nicci French,23,2,55,2023-W37,79813
 top60,855,De Cock en een veld papavers,Baantjer,20,3,29,2005-W10,3095
+top60,855,De dichter en de duivel,Lieke Marsman,19,1,4,2026-W52,91852
 top60,853,Longeneeslijk,Eva Hermans-Kroot,23,1,44,2025-W33,86113
 top60,852,Toen het donker werd,Simone van der Vlugt,27,5,56,2017-W32,31956
 top60,852,De olijfboom,Lucinda Riley,33,7,59,2023-W20,68297
@@ -602,6 +603,7 @@ top60,814,De nachtwandelaar,Marianne Fredriksson,19,7,53,2003-W43,5748
 top60,813,Ken je me nog?,Sophie Kinsella,25,4,39,2009-W46,40467
 top60,813,Opgeruimd!,Marie Kondo,32,6,52,2019-W04,67067
 top60,812,Dagboek van een muts 7. Drama voor de camera.,Rachel Renée Russell,25,2,56,2015-W43,30906
+top60,811,Het Waterpark,Rutger Vink & Thomas van Grinsven,15,1,24,2026-W52,92765
 top60,809,Crossfire 1. Verslaafd aan jou,Sylvia Day,25,9,57,2013-W20,66891
 top60,809,De zilverboom,Lucinda Riley,20,1,54,2021-W19,68326
 top60,808,In mijn dromen,Simone van der Vlugt,20,2,57,2012-W26,38445
@@ -619,13 +621,14 @@ top60,803,Naar zachtheid en een warm omhelzen,Adriaan van Dis,24,2,25,2024-W13,8
 top60,799,Ondersteboven,Jill Mansell,26,5,55,2009-W34,17764
 top60,799,Rik en Jesper overleven op een onbewoond eiland,Rik Kleeven & Jesper Weijs,25,2,59,2024-W50,83897
 top60,798,Niets dan de waarheid,David Baldacci,20,2,60,2008-W40,23505
-top60,798,De dichter en de duivel,Lieke Marsman,18,1,3,2026-W51,91852
 top60,797,Mijn verhaal,Hillary Rodham Clinton,26,7,48,2004-W33,4387
 top60,797,De Aardkinderen 6. Het lied van de grotten.,Jean M. Auel,20,1,41,2012-W11,66809
 top60,796,Harry Potter en de halfbloed prins,J.K. Rowling,20,1,57,2007-W32,59380
 top60,796,Laat je hersenen niet zitten,Erik Scherder,23,4,37,2015-W22,27632
 top60,793,Het leven van een loser. Vet koel,Jeff Kinney,24,5,52,2019-W49,31075
 top60,792,Wie niet horen wil,Nicci French,22,3,60,2021-W36,32187
+top60,792,Omringd door idioten,Thomas Erikson,35,18,50,2026-W52,88119
+top60,792,Hèhè,Paulien Cornelisse,26,2,23,2026-W52,90633
 top60,791,Jager,Lars Kepler,22,1,60,2017-W31,24141
 top60,789,In hoger sferen + cd,Paul Witteman,22,7,59,2006-W15,5669
 top60,787,De Zoete Zusjes zijn de baas,Hanneke de Zoete,21,3,50,2025-W05,84840
@@ -639,15 +642,14 @@ top60,782,Sneeuwengelen,Suzanne Vermeer,17,5,34,2016-W10,67108
 top60,782,Valse getuige,Karin Slaughter,17,1,47,2021-W40,68874
 top60,782,"Het Moppenboek van Rutger, Thomas en Paco",Rutger Vink & Thomas van Grinsven,24,1,37,2024-W49,82905
 top60,781,Huis vol leugens,Nicci French,19,1,37,2020-W01,32032
-top60,781,Omringd door idioten,Thomas Erikson,34,18,36,2026-W51,88119
 top60,779,Judas,Amos Oz,19,4,48,2016-W13,25577
 top60,778,In hechtenis,Nicci French,20,1,55,2020-W35,32033
 top60,777,De geboorte van een gezin,Daphne Deckers,20,6,44,2003-W24,39707
+top60,777,Even simpel,Yotam Ottolenghi,16,2,8,2026-W52,92678
 top60,775,Genadeloos,Karin Slaughter,20,2,50,2019-W25,68696
 top60,775,De tuinen van Buitenzorg,Jan Brokken,19,4,58,2021-W24,45034
 top60,775,Fairy Tale,Stephen King,23,2,58,2023-W09,77506
 top60,774,Lessen,Ian McEwan,25,5,55,2023-W34,79022
-top60,774,Het Waterpark,Rutger Vink & Thomas van Grinsven,14,1,27,2026-W51,92765
 top60,772,Het leven van een loser. Geen paniek!,Jeff Kinney,25,4,56,2013-W48,30787
 top60,772,Die ene patiënt,Ellen de Visser,28,5,14,2021-W05,32225
 top60,772,Aleksandra,Lisa Weeda,20,1,49,2022-W45,69135
@@ -680,7 +682,6 @@ top60,754,De Cock en de dood van een kunstenaar,Baantjer,18,1,60,2006-W05,30442
 top60,754,Bindi,Maria Mosterd,18,5,57,2009-W44,54251
 top60,754,Aleph,Paulo Coelho,21,2,48,2012-W03,34508
 top60,754,Let op mijn woorden,Griet op de Beeck,21,2,56,2020-W06,42870
-top60,754,Hèhè,Paulien Cornelisse,25,2,33,2026-W51,90633
 top60,751,De Zoete Zusjes gaan verhuizen,Hanneke de Zoete,17,4,49,2024-W02,81217
 top60,750,Het motief,David Baldacci,18,4,51,2017-W36,67188
 top60,750,Amalia,Claudia de Breij,17,1,48,2022-W19,74603
@@ -724,7 +725,6 @@ top60,726,In het licht van wat wij weten,Zia Haider Rahman,19,6,49,2015-W37,5141
 top60,725,Fokke & Sukke. Het afzien van 2003,Reid,17,1,55,2004-W17,6860
 top60,724,Het Janson Dilemma,Robert Ludlum,21,4,58,2004-W40,2597
 top60,724,Absolute Democratie,Ilja Leonard Pfeijffer,20,4,50,2026-W26,90384
-top60,724,Even simpel,Yotam Ottolenghi,15,2,12,2026-W51,92678
 top60,723,Can't Hurt Me,David Goggins,30,18,50,2024-W10,80813
 top60,722,Hoe overleef ik mijn ouders? (en zij mij!),Francine Oomen,15,2,33,2006-W02,32534
 top60,722,Spin,Lars Kepler,17,3,45,2023-W10,78482
@@ -757,6 +757,7 @@ top60,701,Ottolenghi Test Kitchen - Shelf Love,Yotam Ottolenghi & Noor Murad,20,
 top60,699,Souvenir,Suzanne Vermeer,18,3,47,2020-W35,67420
 top60,697,De Zoete Zusjes gaan op avontuur,Hanneke de Zoete,15,5,23,2025-W50,88584
 top60,696,Het jaar van de Sprinkhaan,Terry Hayes,16,2,45,2024-W09,82169
+top60,695,De ongelooflijke geschiedenis,"Beatrice de Graaf, Stefan Paas & David Boogerd",15,1,17,2026-W52,92769
 top60,694,Shopaholic! omnibus,Sophie Kinsella,22,13,53,2004-W45,40115
 top60,694,De boodschapper en de Koran,Kader Abdolah,19,1,36,2008-W40,41292
 top60,694,Verlos ons van het kwaad,David Baldacci,18,4,57,2010-W37,23579
@@ -778,6 +779,7 @@ top60,679,It ends with us,Colleen Hoover,21,1,47,2025-W02,84603
 top60,678,Hoe overleef ik mijn vriendje? (en hij mij!),Francine Oomen,16,2,50,2009-W02,45172
 top60,678,Morgen ben ik weer thuis,Simone van der Vlugt,18,3,53,2014-W01,38626
 top60,677,De overbodigen,Herman Koch,18,3,37,2026-W45,90383
+top60,677,Vergelding,Michael Berg,24,10,32,2026-W52,90309
 top60,676,Sorry!,Youp van 't Hek,17,5,60,2015-W07,66608
 top60,675,Hartslag & Diagnose besmet,Tess Gerritsen,19,6,47,2009-W41,40428
 top60,675,De terugkeer,David Baldacci,18,5,58,2026-W37,91473
@@ -830,11 +832,9 @@ top60,652,Onschuldig,David Baldacci,17,4,60,2012-W36,66815
 top60,652,VSV,Leon de Winter,15,5,47,2012-W40,24710
 top60,652,Onder de Italiaanse zon,Santa Montefiore,19,1,60,2018-W33,22290
 top60,652,Mijn verloren dochter,Kristin Hannah,21,9,56,2026-W37,91232
-top60,651,De ongelooflijke geschiedenis,"Beatrice de Graaf, Stefan Paas & David Boogerd",14,1,19,2026-W51,92769
 top60,650,Het einde van Erna Ankersmit,Anna Enquist,16,2,60,2026-W23,90455
 top60,648,Dikkie Dik jarig!,Jet Boeke,17,8,59,2003-W27,2966
 top60,648,Politie,Jo Nesbø,18,9,51,2014-W25,25453
-top60,648,Vergelding,Michael Berg,23,10,32,2026-W51,90309
 top60,647,Het leven van een loser 14. Totaal gesloopt.,Jeff Kinney,22,6,55,2020-W50,31225
 top60,646,De verdediging,John Grisham,20,3,38,2016-W25,67106
 top60,646,Jouw krachtige brein,Charlotte Labee,14,1,49,2023-W38,80506
@@ -956,6 +956,7 @@ top60,580,Mini shopaholic,Sophie Kinsella,17,2,59,2011-W31,40612
 top60,580,On the go,Rens Kroes,14,2,49,2016-W39,14412
 top60,580,Nacht,Lars Kepler,15,7,54,2025-W26,86882
 top60,579,Het plan,Nando Boers,15,8,52,2023-W52,80748
+top60,579,"Super Simple, Very Tasty",Sepp van Dijk,16,1,33,2026-W52,89348
 top60,578,Het verhaal van Nederland,Florence Tonk,15,11,38,2022-W25,75288
 top60,576,Zussen voor altijd,Erica James,30,5,47,2009-W40,35226
 top60,575,Inferno,Dan Brown,15,2,53,2013-W35,9883
@@ -1014,7 +1015,6 @@ top60,553,Landlijnen,Raynor Winn,19,3,56,2023-W04,77607
 top60,552,Jamie Oliver - EEN,Jamie Oliver,21,8,60,2023-W04,77372
 top60,551,Mag ik je nummer even,Sophie Kinsella,18,5,52,2013-W09,40816
 top60,551,Ardèche,Linda van Rijn,13,3,57,2024-W38,84335
-top60,551,"Super Simple, Very Tasty",Sepp van Dijk,15,1,55,2026-W51,89348
 top60,550,Verlies,Nicci French,12,4,38,2004-W07,4293
 top60,550,Vlinders voor altijd,Jill Mansell,14,7,58,2018-W19,27235
 top60,550,Rust en Vreugd,Hendrik Groen,16,6,57,2022-W16,33858
@@ -1075,6 +1075,7 @@ top60,527,Misleid,Harlan Coben,20,7,46,2026-W34,87052
 top60,526,Bridget Jones. Het nieuwe dagboek,Helen Fielding,17,14,59,2005-W10,4874
 top60,526,Wim Kieft. De terugkeer.,Michel van Egmond,11,4,41,2019-W03,51789
 top60,526,Eigen welzijn eerst,Roxane van Iperen,15,2,59,2022-W35,76363
+top60,526,Johnnie Walker,Connie Palmen,14,1,55,2026-W52,92677
 top60,525,Zij die moet sterven. Millennium 6,David Lagercrantz,12,1,45,2019-W46,55266
 top60,524,De Dominee,Bart Middelburg & Paul Vugts,16,9,52,2004-W45,1594
 top60,523,Het Rosie effect,Graeme Simsion,46,21,58,2018-W30,18038
@@ -1084,7 +1085,6 @@ top60,521,Kwartet,Anna Enquist,16,13,49,2014-W39,34679
 top60,521,Eenvoudiger leven,Mark Verhees,14,10,51,2020-W36,63256
 top60,520,Wat spook jij uit?,Sophie Kinsella,20,14,60,2011-W14,40574
 top60,520,"Ik wil iets van jou, jij wilt iets van mij",Margriet Sitskoorn,15,8,57,2013-W19,36147
-top60,520,Johnnie Walker,Connie Palmen,13,1,56,2026-W50,92677
 top60,519,De samenzwering,David Baldacci,17,8,54,2006-W25,2216
 top60,519,Het leven van een loser 15. Kopje-onder.,Jeff Kinney,15,12,39,2021-W42,31226
 top60,518,Spelen,Mart Smeets,14,12,43,2004-W37,1597
@@ -1155,6 +1155,7 @@ top60,498,De kleine verlossing of de lust van ontlasten,Midas Dekkers,12,4,56,20
 top60,498,De zomer van jou en mij,Jill Mansell,17,3,52,2026-W32,91135
 top60,497,Ongetemd leven,Glennon Doyle,16,1,39,2021-W05,20075
 top60,497,Optimisme zonder hoop,Tommy Wieringa,11,1,56,2025-W24,86986
+top60,497,Lord M.,Arthur Japin,15,3,53,2026-W52,92535
 top60,496,Negentig dagen Genevieve,Lucinda Carrington,20,16,46,2013-W10,68020
 top60,496,Ons creatieve brein,Dick Swaab,16,3,45,2017-W02,44746
 top60,495,Vaderwraak,Anders Roslund & Borge Hellström,17,9,60,2008-W22,41375
@@ -1177,7 +1178,6 @@ top60,490,De Lance factor,Mart Smeets,11,3,40,2011-W34,47753
 top60,490,Zweedse laarzen,Henning Mankell,14,5,39,2016-W03,41790
 top60,490,De verbeelding,Harlan Coben,15,13,51,2016-W35,21898
 top60,490,DRIVE. Train je stoïcijnse mindset.,Mark Tuitert,16,6,60,2024-W02,74479
-top60,489,Lord M.,Arthur Japin,14,3,60,2026-W50,92535
 top60,488,Open. Een autobiografie.,Andre Agassi,12,8,40,2010-W10,23543
 top60,488,Dagboek van een muts. Er was eens…,Rachel Renée Russell,14,4,57,2016-W01,30962
 top60,488,Sneijder,Kees Jansma,11,1,55,2020-W37,51929
@@ -1237,6 +1237,7 @@ top60,468,Macbeth,Jo Nesbø,17,8,60,2018-W32,36885
 top60,468,B&B Italia,Linda van Rijn,18,9,46,2025-W33,87199
 top60,467,Hoezo oud?,Peter van Straaten,15,9,55,2009-W09,38774
 top60,467,Spiegelman,Lars Kepler,12,7,50,2021-W06,69026
+top60,467,Dank voor stank,Dav Pilkey,9,1,21,2026-W52,93397
 top60,466,Emoticon,Jessica Durlacher,16,5,56,2005-W02,2300
 top60,466,Lang leve de liefde,Jill Mansell,17,13,55,2016-W34,26979
 top60,465,Top hit,Jill Mansell,22,13,56,2004-W37,26558
@@ -1287,6 +1288,7 @@ top60,453,Twilight,Stephenie Meyer,25,17,57,2011-W02,49159
 top60,453,De 100-jarige man die terugkwam om…,Jonas Jonasson,12,6,59,2018-W39,28550
 top60,453,De 6:20 man,David Baldacci,11,5,54,2022-W43,77170
 top60,453,Sneeuwstorm,Suzanne Vermeer,11,2,54,2024-W14,82727
+top60,453,Taal is zeg maar echt mijn ding,Paulien Cornelisse,12,3,30,2026-W52,86724
 top60,452,De Acht,Katherine Neville,17,20,49,2005-W36,2607
 top60,452,President vermist,Bill Clinton en James Patterson,12,3,50,2018-W35,48109
 top60,452,Mentale kracht,Dai Carter,21,2,50,2023-W33,79026
@@ -1376,12 +1378,12 @@ top60,427,Het aanzien van 2007,Han van Bree,10,2,48,2008-W12,32624
 top60,427,Manlief,Daphne Deckers,12,15,55,2009-W04,39845
 top60,427,Vuurtorenwachter,Camilla Läckberg,12,11,56,2011-W23,38275
 top60,427,Mont Blanc,Suzanne Vermeer,11,4,56,2015-W14,67015
-top60,427,Dank voor stank,Dav Pilkey,8,1,20,2026-W51,93397
 top60,426,De beschermengel,Paulo Coelho,11,5,56,2010-W44,34431
 top60,426,Troostkind,Loes den Hollander,16,10,58,2012-W34,45599
 top60,426,Dieper dan de doden,Tami Hoag,14,6,60,2012-W37,40692
 top60,426,Verzoeking,Harlan Coben,21,16,44,2015-W07,22153
 top60,426,Santorini,Linda van Rijn,13,3,58,2026-W32,91051
+top60,426,De Franse illusie,John Grisham,12,11,11,2026-W52,93062
 top60,425,De zesde mei,Tomas Ross,10,6,48,2003-W46,2307
 top60,425,Zoete mond,Thomas Rosenboom,12,7,49,2010-W02,18797
 top60,425,Achtste-groepers huilen niet,Jacques Vriens,13,14,21,2012-W19,13772
@@ -1393,7 +1395,6 @@ top60,423,Ewout,Ewout Genemans,11,6,52,2026-W05,89677
 top60,422,Yab Yum,Theo Heuft,14,12,44,2010-W02,50953
 top60,422,Winterberg,Suzanne Vermeer,11,3,52,2016-W44,67216
 top60,422,Staatsgeheim,David Baldacci,13,11,49,2024-W08,82350
-top60,422,Taal is zeg maar echt mijn ding,Paulien Cornelisse,11,3,34,2026-W51,86724
 top60,421,Mobiel,Stephen King,14,15,56,2006-W25,26712
 top60,421,Enkhuizer Almanak 2013,,12,16,48,2013-W03,60767
 top60,421,Vergeten,David Baldacci,15,16,58,2013-W08,66816
@@ -1418,6 +1419,7 @@ top60,414,"De jongen, de mol, de vos en het paard. Het geanimeerde verhaal.",Cha
 top60,413,Wisselgeld,Loes den Hollander,12,9,53,2010-W13,59154
 top60,413,Universele reisgids voor moeilijke landen,Jelle Brandt Corstius,11,3,35,2012-W38,42397
 top60,413,13 uur,Deon Meyer,16,15,54,2012-W39,66842
+top60,413,Orlando,Harry Whittaker,7,1,3,2026-W52,93588
 top60,412,De terugkeer van de dansleraar,Henning Mankell,17,6,59,2011-W08,41534
 top60,412,Bernhard. Een verborgen geschiedenis.,Annejet van der Zijl,13,2,56,2011-W13,18854
 top60,412,Voor het eerst,Herman van Veen,12,7,57,2019-W05,66540
@@ -1449,6 +1451,7 @@ top60,406,De diepst verborgen herinnering van de mens,Mohamed Mbougar Sarr,16,13
 top60,406,Held in eigen verhaal,Iris Enthoven,11,10,49,2025-W37,88114
 top60,405,LvG,Louis van Gaal & Robert Heukels,11,1,60,2020-W31,48178
 top60,404,Langzame man,J.M. Coetzee,10,7,52,2005-W40,6637
+top60,404,Het boek der omhelzingen,Sinan Can,7,1,1,2026-W52,93589
 top60,403,Ik krijg je wel,Sophie Kinsella,11,11,50,2013-W36,40803
 top60,403,Het aanzien van 2017,Han van Bree,10,1,43,2018-W12,14434
 top60,402,Specht en zoon,Willem Jan Otten,15,12,45,2008-W04,38700
@@ -1480,6 +1483,7 @@ top60,397,Duizend schitterende zonnen. Gebonden editie.,Khaled Hosseini,15,10,55
 top60,397,De nieuwe achternaam,Elena Ferrante,18,24,60,2017-W38,33171
 top60,397,Vuur en woede,Michael Wolff,8,1,38,2018-W11,42908
 top60,397,Het verkeerde kind,M.J. Arlidge & Julia Crouch,13,3,57,2025-W20,86559
+top60,397,Veggilaine voor ieder seizoen,Ghislaine Voogd,10,1,15,2026-W52,93269
 top60,396,Gruwelijk grappige griezelverhalen,"Tosca Menten, Jozua Douglas en Manon Sikkel",11,9,44,2017-W43,27186
 top60,395,De Movo Tapes,A.F.Th. van der Heijden,10,4,56,2003-W17,1747
 top60,395,Afblijven. Filmeditie,Carry Slee,13,9,54,2006-W52,52703
@@ -1506,6 +1510,7 @@ top60,391,Heks,Camilla Läckberg,11,1,56,2018-W01,38410
 top60,391,Reserve,Prins Harry,10,1,38,2023-W20,78940
 top60,390,Het cultureel woordenboek,,23,25,57,2003-W47,4290
 top60,390,Snoecks 2012,,12,18,60,2012-W03,61699
+top60,390,Pien's Dinner Club,Pien Wekking,12,2,43,2026-W52,89521
 top60,389,Voortvluchtig,Karin Alvtegen,12,12,42,2004-W25,4781
 top60,389,Lotte Weeda,Maarten 't Hart,10,5,57,2004-W45,3663
 top60,389,Wie rijmt er mee?,Vivian den Hollander en Dagmar Stam,9,6,47,2008-W43,48871
@@ -1547,6 +1552,7 @@ top60,382,Verborgen gebreken,Sophie Hannah,9,7,60,2014-W42,35359
 top60,382,Als het bloedt,Stephen King,11,3,48,2020-W33,22974
 top60,382,Brain Food Smoothies,Charlotte Labee,9,4,58,2023-W30,20218
 top60,382,De waanzinnige boomhut van 169 verdiepingen,Andy Griffiths & Terry Denton,12,2,50,2024-W18,82822
+top60,381,Schiereiland,Suzanne Vermeer,12,4,35,2026-W52,93059
 top60,380,CSI. Oud zeer,Max Allan Collins,9,7,39,2005-W40,59142
 top60,380,Logboek van een onbarmhartig jaar,Connie Palmen,9,5,32,2012-W02,42360
 top60,380,De lange weg naar de vrijheid,Nelson Mandela,11,11,53,2014-W09,47345
@@ -1573,7 +1579,6 @@ top60,377,Orakel,Thomas Olde Heuvelt,12,5,52,2021-W25,23020
 top60,376,Liefde in tijden van cholera,Gabriel García Márquez,14,4,53,2008-W16,33488
 top60,376,De Bosatlas van Amsterdam,,12,1,54,2016-W03,15016
 top60,376,Je hebt wél iets te verbergen,Maurits Martijn & Dimitri Tokmetzis,15,2,48,2017-W03,63072
-top60,376,De Franse illusie,John Grisham,11,14,21,2026-W51,93062
 top60,375,Bespaar met Jamie,Jamie Oliver,13,23,51,2014-W03,19551
 top60,375,Wacht op mij,Santa Montefiore,12,4,52,2023-W20,79094
 top60,374,Het aanzien van 2022,Han van Bree,10,2,57,2023-W12,78956
@@ -1589,9 +1594,9 @@ top60,372,Broederschap,Frans Timmermans,8,3,43,2016-W05,55684
 top60,372,Eén minuut voor middernacht,David Baldacci,12,8,60,2020-W08,67358
 top60,372,Het schaarse licht,Nino Haratischwili,15,14,39,2023-W12,78302
 top60,372,De Nachtdienst,Esther Verhoef,19,20,56,2024-W36,83421
-top60,372,Pien's Dinner Club,Pien Wekking,11,2,44,2026-W51,89521
 top60,371,De verre horizon,Santa Montefiore,9,3,52,2021-W21,23070
 top60,371,De Flessentrekker,Ilja Gort,11,7,55,2024-W31,83950
+top60,371,Himmler in New York,Arnon Grunberg,7,5,9,2026-W52,93592
 top60,370,"Daantje, de wereldkampioen",Roald Dahl,10,8,15,2013-W42,30832
 top60,370,Daar is hij weer,Timur Vermes,16,19,57,2014-W03,63947
 top60,370,Het grote gevecht,Jeroen Smit,13,2,60,2020-W04,42829
@@ -1655,8 +1660,6 @@ top60,355,Meisje vermist,Tess Gerritsen,14,16,57,2015-W36,40969
 top60,355,De nachtegaal,Kristin Hannah,18,28,59,2016-W23,22364
 top60,355,Het wilde dierenorkest,Dan Brown,13,6,59,2020-W52,27444
 top60,355,"Het Moppenboek van Rutger, Thomas en Paco 2",Rutger Vink & Thomas van Grinsven,14,5,40,2025-W49,86560
-top60,355,Schiereiland,Suzanne Vermeer,11,4,41,2026-W51,93059
-top60,355,Orlando,Harry Whittaker,6,1,4,2026-W51,93588
 top60,354,Lekker nooit niet bang!,Vivian den Hollander en Dagmar Stam,8,6,43,2017-W43,14452
 top60,354,Baantjer. De Cock en het kind van de rekening.,Peter Römer,8,1,44,2023-W39,81013
 top60,353,Driftleven,Loes den Hollander,9,6,43,2009-W24,59242
@@ -1676,7 +1679,6 @@ top60,351,Het aanzien van 2018,Han van Bree,10,4,51,2019-W14,14713
 top60,351,Een film met Sophia,Herman Koch,8,1,35,2021-W43,32207
 top60,351,De kleuren van schoonheid. Sophia's triomf.,Corina Bomann,8,1,36,2022-W14,75363
 top60,351,Biecht aan mijn vrouw,Pieter Waterdrinker,10,3,52,2022-W23,75890
-top60,351,Veggilaine voor ieder seizoen,Ghislaine Voogd,9,1,17,2026-W51,93269
 top60,350,De stenen kist,Kjell Eriksson,13,11,55,2005-W16,4787
 top60,350,De Tour van '80,Mart Smeets,11,7,33,2020-W26,71598
 top60,349,Zonder moeder,Karina Schaapman,10,2,44,2004-W14,5663
@@ -1689,6 +1691,7 @@ top60,347,CSI. Koudvuur,Max Allan Collins,13,18,57,2004-W41,6820
 top60,347,Helden,Stephen Fry,12,12,55,2019-W15,66584
 top60,347,De tovervinger,Roald Dahl,11,17,37,2022-W42,77171
 top60,347,De stikstoffuik,Arnout Jaspers,8,1,59,2023-W22,79476
+top60,347,De eeuwigheid in een kort moment,Elif Shafak,10,12,22,2026-W52,93275
 top60,346,De pianostemmer,Daniel Mason,20,26,58,2008-W34,24330
 top60,346,Je mag mij altijd bellen,Karin Kuiper,10,2,59,2008-W47,17484
 top60,346,Rokjesdag,Martin Bril,9,11,58,2010-W25,42279
@@ -1700,12 +1703,12 @@ top60,345,Hemelen,Marion Pauw,13,25,55,2015-W25,31684
 top60,345,Nora,Colm Tóibín,14,23,43,2016-W12,41766
 top60,345,Het schaduwspel,Simone van der Vlugt,10,11,60,2018-W37,31873
 top60,345,De verdwijning van Stephanie Mailer,Joël Dicker,10,6,50,2019-W24,69220
+top60,345,Dit wordt toch niks,Michel van Egmond,12,2,41,2026-W52,92768
 top60,344,Stille Willem,Harry Lensink,14,13,60,2007-W03,53149
 top60,344,Waarom vuilnismannen meer verdienen dan bankiers,Rutger Bregman + Jesse Frederik,8,3,28,2018-W47,62906
 top60,344,Wij willen gangster worden,George Boellaard,11,5,55,2021-W33,65915
 top60,344,Het intieme leven,Niccolò Ammaniti,9,12,37,2023-W19,79535
 top60,344,Dromen van een nieuw begin,Corina Bomann,7,2,34,2025-W37,88326
-top60,344,Het boek der omhelzingen,Sinan Can,6,1,2,2026-W51,93589
 top60,343,De heimweefabriek,Douwe Draaisma,7,3,25,2008-W17,59938
 top60,343,Toewijding,Elizabeth Gilbert,12,16,51,2011-W10,24805
 top60,342,The naked chef,Jamie Oliver,22,14,52,2004-W10,20240
@@ -1740,6 +1743,7 @@ top60,335,Gedichten die vrouwen aan het huilen maken,Isa Hoes (samenstelling),12
 top60,335,Het Rosie resultaat,Graeme Simsion,12,8,49,2019-W20,27325
 top60,335,Totaal 2,Marcel van Roosmalen,8,6,41,2023-W28,80279
 top60,335,De onzichtbaren,Frank Nellen,12,11,51,2024-W21,82983
+top60,335,Terug naar Hildegard,Susan Smit,9,3,44,2026-W52,93399
 top60,334,25 wereldroutes die je gedaan moet hebben,Floortje Dessing,12,13,59,2007-W29,41997
 top60,334,Gone Girl,Gillian Flynn,17,20,47,2015-W04,22160
 top60,334,Ik ben een eiland,Tamsin Calidas,14,20,52,2021-W38,63378
@@ -1774,7 +1778,6 @@ top60,327,De val,David Baldacci,10,16,56,2026-W05,89682
 top60,326,De kinderen van Húrin,J.R.R. Tolkien,9,7,38,2007-W25,21154
 top60,326,Nouveau riche & andere spannende verhalen,Esther Verhoef,9,9,58,2011-W27,38335
 top60,325,De tijd van loslaten,Kristin Hannah,12,6,53,2026-W05,88459
-top60,325,Dit wordt toch niks,Michel van Egmond,11,2,53,2026-W51,92768
 top60,324,"De Giraffe, de Peli en Ik",Roald Dahl,10,12,38,2009-W44,30582
 top60,324,7 x anders.,Jamie Oliver,10,8,31,2020-W53,20078
 top60,323,Geel,Mart Smeets,11,17,54,2007-W30,47463
@@ -1808,18 +1811,17 @@ top60,319,Hay,Sander Donkers,10,2,42,2017-W17,51542
 top60,319,Ciao Bella,Linda van Rijn,14,16,58,2022-W31,76051
 top60,319,Lourdes aan de Maas,Michel van Egmond & Martijn Krabbendam,11,3,48,2022-W51,77803
 top60,319,Veggilaine,Ghislaine Voogd,17,1,55,2026-W03,85073
-top60,319,Himmler in New York,Arnon Grunberg,6,5,9,2026-W51,93592
 top60,318,Scoubidou vakantiepret,Yoarra,8,4,59,2004-W36,1736
 top60,318,Godverdomse dagen op een godverdomse bol,Dimitri Verhulst,12,11,59,2009-W28,28137
 top60,318,De buurjongen,Jan Siebelink,10,2,58,2017-W50,25047
 top60,318,De verloren familie,Jenna Blum,11,19,57,2018-W05,22509
 top60,318,De kaasfabriek,Simone van der Vlugt,9,9,50,2020-W44,32177
-top60,318,Terug naar Hildegard,Susan Smit,8,3,47,2026-W51,93399
 top60,317,Finkers op een hoop,Herman Finkers,11,19,52,2007-W17,58771
 top60,317,De wettelozen,John Grisham,10,13,25,2010-W25,23660
 top60,317,Erfenis,Christopher Paolini,9,2,51,2012-W03,21475
 top60,317,Single en Sexy,Mariëtte Middelbeek,21,16,60,2013-W30,69910
 top60,317,De brief voor de koning,Tonke Dragt,15,16,38,2020-W13,29917
+top60,317,De laatste gondel,Jan Brokken,7,10,16,2026-W52,93609
 top60,316,De winnaar staat alleen,Paulo Coelho,10,9,55,2009-W28,34338
 top60,316,De koning,Kader Abdolah,9,2,55,2011-W19,41473
 top60,316,Morele revolutie,Rutger Bregman,8,1,48,2026-W15,90457
@@ -1862,7 +1864,6 @@ top60,309,Lang leve de liefde,Jill Mansell,12,24,47,2017-W37,27175
 top60,309,5 Ingrediënten Mediterraan,Jamie Oliver,14,5,39,2024-W20,81218
 top60,309,Gruffaloma,Julia Donaldson,10,6,53,2026-W49,92770
 top60,308,Baantjer. De Cock en een dodelijk spel.,Peter Römer,8,3,50,2022-W39,77197
-top60,308,De eeuwigheid in een kort moment,Elif Shafak,9,12,25,2026-W51,93275
 top60,307,De Grijze Jager 10. De keizer van Nihon-Ja.,John Flanagan,8,6,52,2011-W31,28914
 top60,307,De Grijze Jager 11. De verloren verhalen.,John Flanagan,8,2,38,2012-W15,29010
 top60,307,Het grote dilemma op dinsdag boek,,11,14,40,2015-W05,17140
@@ -1896,6 +1897,7 @@ top60,302,Verloren onschuld,Elizabeth George,9,7,59,2014-W14,23713
 top60,302,Mooi werk,Ben Tiggelaar,6,1,47,2016-W08,58540
 top60,302,Kwallenpap & slakkenvla,Marianne Busser & Ron Schröder,8,10,53,2017-W43,51697
 top60,302,Stad vol ballonnen,Femke van der Laan,8,5,43,2019-W29,48154
+top60,302,Finale,Michael Berg,6,1,18,2026-W52,93698
 top60,301,Garfield 41,Jim Davis,12,13,37,2003-W19,2117
 top60,301,Dreamcatcher (Dromenvanger),Stephen King,11,15,50,2003-W22,2557
 top60,301,Sporen,Patricia Cornwell,16,27,44,2005-W11,2584
@@ -1948,6 +1950,7 @@ top60,292,Ga als een rivier,Shelley Read,22,24,60,2025-W35,85077
 top60,291,Loverboy,René Appel,10,8,50,2005-W30,41995
 top60,291,Ademloos,Kim Moelands,11,12,48,2012-W11,40649
 top60,291,Het Pilgrim Fathers-complot,Jeroen Windmeijer,8,15,39,2018-W40,68638
+top60,291,Moet alles kapot?,Youp van 't Hek,11,16,20,2026-W52,93176
 top60,290,Ontvoerd,Arjan Erkel,11,14,14,2008-W04,37966
 top60,290,Het vrolijke voorleesboek van Kikker,Max Velthuijs,23,31,56,2015-W42,29862
 top60,290,Ssst! De tijger slaapt. Editie met vingerpoppetje.,Britta Teckentrup,6,4,36,2018-W07,29265
@@ -2052,6 +2055,7 @@ top60,273,De poepdokter,Nienke Tode-Gottenbos,9,2,58,2016-W36,62999
 top60,273,Het wonderlijke verhaal van de man die…,Per J Andersson,13,27,60,2018-W39,22714
 top60,273,Ik weet je wachtwoord,Daniël Verlaan,9,2,57,2020-W52,74388
 top60,273,Sapiens. Een beeldverhaal.,"Yuval Noah Harari, D. Vandermeulen & D. Casanave",9,16,43,2021-W04,66695
+top60,273,Breekpunt,David Baldacci,6,13,13,2026-W52,93704
 top60,272,Herinneringen van een engelbewaarder,Willem Frederik Hermans,9,7,45,2004-W19,2322
 top60,272,Kennedy's brein,Henning Mankell,6,9,35,2007-W40,41267
 top60,272,De uitverkorene,Fayza Oum'Hamed,9,12,56,2009-W46,48560
@@ -2061,7 +2065,6 @@ top60,272,"Wat je zoekt, zoekt jou",Kader Abdolah,14,22,47,2023-W12,78571
 top60,272,Het nieuwe IJzeren Gordijn,Rob de Wijk,9,4,42,2024-W25,83687
 top60,272,Geheimen van de zee,Santa Montefiore,8,5,57,2025-W21,87050
 top60,272,Een rugzak vol,Pieter Koolwijk,9,9,39,2026-W42,86483
-top60,272,De laatste gondel,Jan Brokken,6,10,10,2026-W51,93609
 top60,271,De wraak van Prada,Lauren Weisberger,7,11,44,2013-W40,21947
 top60,271,Bella Italia,Sonja Bakker,9,12,60,2018-W09,61815
 top60,271,Verlangen naar verbinding,Brené Brown,12,15,60,2018-W23,67329
@@ -2131,7 +2134,6 @@ top60,259,Samen eten,Jamie Oliver,9,12,37,2021-W52,20228
 top60,259,De zwijger,René van Stipriaan,11,15,53,2023-W01,74610
 top60,259,En steeds is alles er,Marjoleine de Vos,8,15,46,2024-W07,82220
 top60,259,Onvergetelijk,Matthijs Hermans & Hanneke Mijnster,6,2,41,2026-W02,89847
-top60,259,Finale,Michael Berg,5,1,13,2026-W51,93698
 top60,258,Werelden van tijd,Hans Achterhuis,5,2,29,2003-W19,6085
 top60,258,Een onafwendbaar einde,Elizabeth George,13,20,51,2007-W02,23244
 top60,258,Heerlijk duurt het langst,Jill Mansell,8,5,51,2020-W27,27401
@@ -2175,7 +2177,6 @@ top60,251,Spaar de spotvogel,Harper Lee,8,19,56,2015-W37,25609
 top60,251,Labyrint. De verhalen.,Esther Verhoef,8,20,40,2020-W14,32163
 top60,250,Een schot in de roos,De Waal & Baantjer,9,17,35,2011-W25,51066
 top60,250,Fokke & Sukke. Het afzien van 2015.,"Reid, Geleijnse & Van Tol",7,19,34,2016-W01,61942
-top60,250,Moet alles kapot?,Youp van 't Hek,10,16,29,2026-W51,93176
 top60,249,Hoe schoon is jouw huis,Marja en Liny,10,17,47,2006-W11,39741
 top60,249,Ik moet nog even kijken of ik kan,Liesbeth Smit,8,13,44,2018-W03,36959
 top60,249,De verloren dochters 6. De Argentijnse dochter,Soraya Lane,8,1,59,2025-W34,88112
@@ -2214,6 +2215,7 @@ top60,244,Winterengel,Corina Bomann,9,6,50,2025-W02,85716
 top60,243,Het perkament van Montecassino,Philipp Vandenberg,11,27,59,2007-W09,59108
 top60,243,"Islam voor varkens, apen, ezels en andere beesten",Hans Jansen,7,4,56,2008-W19,52006
 top60,243,Crossfire 2. Begeerd door jou,Sylvia Day,12,9,54,2013-W07,66892
+top60,243,Gooische chaos,Pauline Wingelaar,7,2,26,2026-W52,93597
 top60,242,Ararat,Frank Westerman,7,16,23,2007-W13,44424
 top60,242,Een kleine gouden ring,Kjell Ola Dahl,7,7,53,2008-W23,55148
 top60,242,Leef!,Laura Maaskant,8,13,39,2015-W09,30211
@@ -2264,6 +2266,7 @@ top60,237,Thuis in de Tour,Mart Smeets,9,13,52,2015-W30,73271
 top60,237,Juice,Heleen van Royen,6,4,45,2023-W41,81221
 top60,237,Lord of the Flies,William Golding & Aimée de Jongh,7,7,56,2024-W50,84990
 top60,237,Voor altijd jong,Jade Kops,6,5,52,2026-W21,90021
+top60,237,Co-existentie,Ethan Mollick & Alexander Klöpping,8,2,34,2026-W52,93497
 top60,236,De Afghaan,Frederick Forsyth,10,20,48,2007-W25,23385
 top60,236,Ibiza,Kiki van Dijk,13,26,53,2016-W39,68145
 top60,236,Chickslovefood. Het daily dinner-kookboek.,Nina de Bruijn & Elise Gruppen,12,7,51,2018-W03,14589
@@ -2350,7 +2353,6 @@ top60,225,Alles lijkt zoals het was. De nieuwe standaards,Frits Spits,8,3,60,202
 top60,225,Blondjes Beleggen Beter,Janneke Willemse,11,17,17,2021-W09,20106
 top60,225,Baantjer. De Cock en de eenzame dood.,Peter Römer,7,6,48,2021-W39,31314
 top60,225,Lieve Debbie,Freida McFadden,6,5,47,2026-W12,90385
-top60,225,Breekpunt,David Baldacci,5,14,18,2026-W51,93704
 top60,224,Het verdriet van België,Hugo Claus,6,13,58,2008-W18,24293
 top60,224,Zondagavond,Vonne van der Meer,8,16,60,2009-W13,28145
 top60,224,Beatrix,Jutta Chorus,5,3,41,2013-W22,28194
@@ -2469,7 +2471,6 @@ top60,210,Verhalen uit de pits,Jack Plooij,11,13,59,2019-W34,18537
 top60,210,Klein klein kleutertje,M.J. Arlidge,7,4,46,2019-W37,22842
 top60,210,Stad der nevelen,Carlos Ruiz Zafón,8,15,51,2021-W32,55312
 top60,210,A Heart for Christmas,Sophie Jomain,6,7,47,2025-W49,89254
-top60,210,Co-existentie,Ethan Mollick & Alexander Klöpping,7,2,31,2026-W51,93497
 top60,209,De goede stad,Geert Mak,8,9,57,2007-W17,44327
 top60,209,Top 2000,Diverse auteurs,9,18,47,2009-W03,16681
 top60,209,De brand van Istanbul,Jason Goodwin,7,14,58,2009-W09,24394
@@ -2485,7 +2486,6 @@ top60,208,Zo werden wij rijk,Thomas Lepeltak,8,20,46,2009-W03,63456
 top60,208,Tommie in de zorg,Tommie Niessen,6,3,51,2018-W43,32013
 top60,208,Style your life,Lonneke Nooteboom,5,1,28,2020-W21,20057
 top60,208,Intieme Vreemden,Paul Verhaeghe,7,5,57,2022-W20,75838
-top60,208,Gooische chaos,Pauline Wingelaar,6,2,30,2026-W51,93597
 top60,207,"Hoera, we gaan voorlezen",Marianne Busser & Ron Schröder,6,11,38,2007-W09,40114
 top60,207,Het gesloten koninkrijk,Carmen Bin Ladin,12,8,41,2008-W04,26665
 top60,207,Een nieuwe aarde,Eckhart Tolle,11,18,53,2008-W46,16534
@@ -2549,6 +2549,7 @@ top60,202,Duitse wortels,Laura Starink,6,16,49,2013-W14,44557
 top60,202,Nijntje zingt voor sinterklaas,Dick Bruna,8,17,17,2017-W47,54977
 top60,202,Nederland onder het systeemplafond,Marcel van Roosmalen & Jan Dirk van der Burg,7,19,54,2020-W27,44990
 top60,202,Vijf vrolijke verhalen,Adriaan van Dis,12,29,58,2022-W07,28647
+top60,202,Jezus,Kader Abdolah,7,12,38,2026-W52,93514
 top60,201,Alleman,Philip Roth,7,12,54,2006-W23,2438
 top60,201,Het satijnen hart,Remco Campert,6,15,48,2006-W23,2415
 top60,201,De lunchroom van de weduwen,,5,14,29,2008-W27,38144
@@ -2646,6 +2647,7 @@ top60,190,Eerste liefde,Stine Jensen,5,7,44,2019-W07,58573
 top60,190,Wandellust,Twan Huys,9,15,60,2020-W26,43060
 top60,190,Op de spoedeisende hulp,Heleen Lameijer,9,16,60,2023-W05,78621
 top60,190,Hogere machten,Joost de Vries,10,32,34,2024-W13,82729
+top60,190,De laatste namen van Lukasz,Jaap Robben,10,28,42,2026-W52,93280
 top60,189,Dag van vergelding,Allan Folsom,6,16,52,2004-W43,1958
 top60,189,Het vaderlandse geschiedenis boek,,10,20,56,2005-W14,4101
 top60,189,Een al te mooi meisje,Jan Seghers,8,25,45,2007-W36,41335
@@ -2672,6 +2674,7 @@ top60,188,Lang geleden,Arend van Dam & Alex de Wolf,8,13,21,2020-W42,48687
 top60,188,LEEF,Bibian Mentel,8,9,60,2021-W33,74302
 top60,188,Ik lach om niet te huilen,Lex Kroon,4,3,38,2021-W41,43193
 top60,188,De leeuw in de muis,Rachel Bright & Jim Field,10,16,57,2026-W41,29210
+top60,188,Claus,Jutta Chorus & Bas Blokker,6,19,25,2026-W52,93710
 top60,187,Droom & daad,Ahmed Aboutaleb,4,3,36,2015-W44,58535
 top60,187,Persoonlijke herinneringen,Ruud Lubbers,6,8,54,2018-W22,69642
 top60,187,Bij het licht van de maan,Santa Montefiore,5,8,37,2021-W36,23068
@@ -2760,7 +2763,6 @@ top60,179,Grappig jammer,Tim Hofman,7,5,57,2019-W52,33804
 top60,179,Zorg,Lynn Berger,6,10,47,2022-W33,76998
 top60,179,Een wolkenkrabber op de savanne,Koert Lindijer,7,11,48,2023-W13,79239
 top60,179,Patronen doorbreken,"Hannie van Genderen, Gitta Jacob & Laura Seebauer",15,37,57,2025-W15,81385
-top60,179,Jezus,Kader Abdolah,6,12,43,2026-W51,93514
 top60,178,Gare du Nord,Philip Freriks,5,8,19,2004-W14,5875
 top60,178,Altijd roomboter,Nelleke Noordervliet,9,23,55,2005-W18,5256
 top60,178,Onze oom,Arnon Grunberg,6,13,60,2008-W45,50918
@@ -2795,6 +2797,7 @@ top60,175,Knikkeruil,Martijn van der Linden & Maranke Rinck,3,2,4,2017-W43,58555
 top60,175,#LaatsteVlog,Carry Slee,8,25,46,2017-W48,51713
 top60,175,Rembrandts 'Portret van een jonge man',Jan Six,5,7,41,2018-W25,42926
 top60,175,Geen plan B,Lee Child & Andrew Child,7,12,60,2023-W02,78297
+top60,175,Het grote voorleesboek van de Zoete Zusjes,Hanneke de Zoete,6,4,59,2026-W52,93700
 top60,174,Geschonden,Souad,6,19,50,2004-W20,60583
 top60,174,Mijn held,Ingrid & Dieter Schubert,6,12,23,2004-W43,6097
 top60,174,Retro,Mart Smeets,7,23,45,2006-W01,5489
@@ -2820,7 +2823,6 @@ top60,173,Vleugelman,Gé Vaartjes,7,16,60,2025-W12,86356
 top60,173,Papa is de allerbeste,J.M. Walsh en Judi Abbot,9,22,57,2025-W25,43706
 top60,173,Rik & Jesper escapeboek,Rik Kleeven & Jesper Weijs,8,27,54,2026-W19,90796
 top60,173,"Rare jongens, die Tukkers",Linda Vermeeren,4,12,27,2026-W40,92683
-top60,173,Het grote voorleesboek van de Zoete Zusjes,Hanneke de Zoete,5,4,57,2026-W51,93700
 top60,172,Musicofilia,Oliver Sacks,9,32,54,2008-W09,33545
 top60,172,Twee vrouwen. Luxe editie,Harry Mulisch,4,11,25,2008-W46,58474
 top60,172,Verrassing!,,8,24,56,2011-W14,70320
@@ -2838,7 +2840,6 @@ top60,171,Belasting Almanak 2017,,10,32,37,2017-W11,36388
 top60,171,Oorsprong,Dan Brown,6,12,59,2017-W51,27188
 top60,171,Vrij uitzicht,Anya Niewierra,17,46,50,2025-W35,81086
 top60,171,De Daisy Chain Bloemenwinkel,Laurie Gilmore,5,4,46,2026-W24,91472
-top60,171,De laatste namen van Lukasz,Jaap Robben,9,28,40,2026-W51,93280
 top60,170,Open je hart,Dalai Lama & Nicolaas Vreeland,6,17,50,2008-W06,38644
 top60,170,Gepakt,Mart Smeets,6,21,21,2013-W25,73246
 top60,170,De mythe van het economisme,Jesse Klaver,4,5,32,2015-W41,25708
@@ -2864,6 +2865,7 @@ top60,169,Nachthandel,Lee Child,9,9,56,2018-W02,27201
 top60,169,Het grote ouwe lullen boek,Jerry Goossens & Frank van Hellemondt,5,14,38,2021-W26,20123
 top60,169,De perfecte storm,Jan Rotmans,4,6,22,2023-W47,81155
 top60,169,De laatste terugkeer,Santa Montefiore,5,8,48,2026-W16,90795
+top60,169,Drive,Christian Horner,7,15,31,2026-W52,93405
 top60,168,Dorrestijns vogelgids,Hans Dorrestijn,6,15,35,2007-W15,37118
 top60,168,Killing fields Amsterdam,Steve Brown,8,25,59,2007-W38,37409
 top60,168,"Sexy, but tired. But sexy.",Jamie Li,5,9,57,2018-W33,14540
@@ -2919,6 +2921,7 @@ top60,163,André het astronautje op zoek naar Laika,André Kuipers & Natascha St
 top60,163,De Kooi,Marcel van de Ven,9,25,41,2021-W07,32183
 top60,163,Ziek gelukkig,Ruud ten Wolde,4,1,47,2021-W47,67584
 top60,163,De verborgen psychologie achter populisme,Huub Buijssen,5,21,45,2024-W15,83135
+top60,163,Medusa,Lars Kepler,3,5,7,2026-W52,93885
 top60,162,Het stenen concilie,Jean-Christophe Grangé,8,16,59,2005-W40,4810
 top60,162,Borderliner,Caroline Kraus,6,11,44,2009-W09,39041
 top60,162,Twintig maanden knettergek,Ella Vogelaar & Onno Bosma,5,7,59,2009-W13,69366
@@ -2929,6 +2932,7 @@ top60,162,Heerlijke winter,Natalia & Walter,10,23,29,2022-W02,63168
 top60,162,Smokey Goodness BBQ Snack Attack,Jord Althuizen,6,3,20,2023-W25,79748
 top60,162,Voornamelijk vrouwen,Connie Palmen,5,18,42,2023-W44,81576
 top60,162,Co-intelligentie,Ethan Mollick & Alexander Klöpping,10,30,59,2026-W10,89870
+top60,162,Schaduwen over Hallingham Hall,Corina Bomann,4,5,29,2026-W52,93840
 top60,161,Absolute vrienden,John le Carré,7,24,39,2004-W12,2535
 top60,161,Dochter van Agadir,Ouarda Saillo,6,9,31,2008-W05,39033
 top60,161,Stockholm Delete,Jens Lapidus,8,25,59,2016-W21,67146
@@ -3037,7 +3041,7 @@ top60,152,Dat wil ik later ook!,Vivian den Hollander,6,12,22,2020-W42,14640
 top60,152,Mijn huis is jouw huis,Yvonne Jagtenberg,3,3,24,2023-W43,81668
 top60,152,De havermelkelite,Jonas Kooyman,8,24,44,2024-W36,84475
 top60,152,De koning zonder paard,Levina van Teunenbroek & Charlotte Bruijn,3,1,28,2025-W43,88906
-top60,152,Claus,Jutta Chorus & Bas Blokker,5,19,26,2026-W51,93710
+top60,152,Greens & Beans,Yvette van Boven,5,10,27,2026-W52,93778
 top60,151,Onder de ombu-boom,Santa Montefiore,5,18,30,2004-W22,1950
 top60,151,Na de pauze,Herman Finkers,7,26,50,2009-W41,58814
 top60,151,De een van de ander,Philip Kerr,5,19,38,2009-W50,21401
@@ -3205,6 +3209,7 @@ top60,140,Je kunt het maar één keer doen,Barbara van Beukering,4,8,35,2020-W12
 top60,140,Gewoon zoals je bent,Jonny Lambert,12,31,60,2022-W03,50599
 top60,140,Het verlangen van het weesmeisje,Anne Jacobs,4,5,40,2023-W07,79018
 top60,140,Happy hour,Linda van Rijn,4,9,41,2025-W45,89171
+top60,140,Kettingreactie,Lee Child & Andrew Child,7,14,45,2026-W52,93502
 top60,139,Garfield 44,Jim Davis,6,21,49,2004-W43,2120
 top60,139,Zomeravondvertellingen,Mart Smeets,7,32,35,2004-W53,1579
 top60,139,Timboektoe. De filmeditie,Carry Slee,7,17,53,2007-W49,52724
@@ -3219,7 +3224,6 @@ top60,139,Ons voedsel,Louise O. Fresco,4,4,60,2023-W09,79098
 top60,139,Dank je wel,Toon Tellegen,6,19,59,2023-W27,18962
 top60,139,Afvallen zonder bullshit,Lot Beukers,4,1,43,2024-W19,82892
 top60,139,Keerpunt,Noraly Schoenmaker,5,4,37,2024-W29,84050
-top60,139,Drive,Christian Horner,6,15,38,2026-W51,93405
 top60,138,Elke dag een beetje brutaler,Ute Ehrhardt,11,37,59,2005-W09,4390
 top60,138,CSI. Slangennest,Max Allan Collins,6,29,53,2007-W02,59051
 top60,138,En toen kwam Frankie,Maeve Binchy,6,25,53,2011-W16,49165
@@ -3349,7 +3353,7 @@ top60,130,Dromer,Mark Janssen,3,1,47,2021-W43,58593
 top60,130,Het zwarte boek van de uren,Eva García Sáenz de Urturi,5,9,56,2022-W34,77120
 top60,130,"Traumasporen in lichaam, brein en geest",Bessel van der Kolk,4,5,58,2022-W42,77606
 top60,130,Van huis en haard,Pieter Waterdrinker,4,14,41,2023-W22,80126
-top60,130,Schaduwen over Hallingham Hall,Corina Bomann,3,5,24,2026-W51,93840
+top60,130,Haar laatste adem,M. J. Arlidge & Alex Khan,5,6,48,2026-W52,93401
 top60,129,Allah en Eva,Betsy Udink,6,15,60,2006-W15,5247
 top60,129,Onverklaarbaar bewoond,Bert Keizer,6,24,49,2010-W11,69440
 top60,129,Rond de 40,Mart Smeets,5,18,55,2012-W29,47821
@@ -3430,7 +3434,6 @@ top60,124,Lied van de profeet,Paul Lynch,5,21,48,2024-W19,83374
 top60,124,Caveman,Patrick van der Jagt,4,2,46,2024-W46,85462
 top60,124,De laatste steen,M.J. Arlidge & Steph Broadribb,4,9,60,2024-W46,85464
 top60,124,Littekens uit je jeugd,Christiaan Vinkers,6,26,57,2026-W22,90548
-top60,124,Kettingreactie,Lee Child & Andrew Child,6,14,54,2026-W51,93502
 top60,123,Liefde en schaduw,Isabel Allende,4,7,27,2004-W06,4368
 top60,123,De bijenkorf,Camilo José Cela,3,10,33,2004-W49,3589
 top60,123,Een man voor mijn moeder,Tatjana van Zanten,6,23,49,2006-W13,6747
@@ -3506,6 +3509,7 @@ top60,119,Ik eet zo graag,Pascale Naessens,5,16,47,2021-W39,68014
 top60,119,Een wereld te winnen,Teun Toebes & Jonathan de Jong,3,9,23,2024-W02,82283
 top60,119,De hulp ziet alles,Freida McFadden,4,9,45,2024-W36,84694
 top60,119,Altijd van je af,Sara Berkeljon,4,20,50,2025-W19,87203
+top60,119,Het kerstdiner,Suzanne Vermeer,2,1,2,2026-W52,93937
 top60,118,Confessions of a Shopaholic. Filmeditie.,Sophie Kinsella,7,35,49,2009-W17,40383
 top60,118,Weerzin,René Appel,7,25,48,2009-W27,38232
 top60,118,De cobra,Frederick Forsyth,5,22,54,2010-W44,23709
@@ -3523,7 +3527,6 @@ top60,118,Het nationaalsocialisme als rancuneleer,Menno ter Braak & Bas Heijne,3
 top60,118,We moeten het even over Poetin hebben,Mark Galeotti,4,20,40,2022-W14,75658
 top60,118,Je leven spelen,Frank Verhallen,3,18,23,2024-W39,84914
 top60,118,Ministerie van Oplossingen en de verdwijning van mevrouw Vis,Sanne Rooseboom,3,13,14,2025-W42,88866
-top60,118,Greens & Beans,Yvette van Boven,4,10,35,2026-W51,93778
 top60,117,Slaap!,Annelies Verbeke,8,20,59,2005-W31,4811
 top60,117,De vliegeraar. Geïllustreerde editie,Khaled Hosseini,7,32,59,2007-W20,24119
 top60,117,Lucia de B. Levenslang en tbs,Lucia de Berk,4,14,47,2010-W19,34422
@@ -3533,7 +3536,7 @@ top60,117,J. Kessels: The novel.,P.F. Thomése,5,22,41,2015-W40,28451
 top60,117,Hoe één gekke mier de wereld kan veranderen,Arjan Postma,3,16,32,2020-W40,22978
 top60,117,De kus,Santa Montefiore,4,27,41,2023-W20,79976
 top60,117,Andere werelden dan deze,Stephen King & Peter Straub,4,6,57,2026-W45,93172
-top60,117,Haar laatste adem,M. J. Arlidge & Alex Khan,4,6,58,2026-W51,93401
+top60,117,Bravoer,Tobias Camman,6,3,40,2026-W52,93699
 top60,116,Wat ze wil! + Iemand als jij,Cathy Kelly,3,11,30,2004-W12,4659
 top60,116,Bono over Bono,Michka Assayas,6,24,44,2005-W33,2223
 top60,116,Als de dollar valt,Willem Middelkoop,6,25,51,2008-W42,47521
@@ -3572,6 +3575,7 @@ top60,115,Een hogere liefde,Albert Camus & Bas Heijne,4,6,44,2024-W42,85078
 top60,115,De lotgevallen,Sacha Bronwasser,4,22,36,2024-W45,85397
 top60,115,Bloemeneiland,Suzanne Vermeer,7,31,56,2025-W32,87966
 top60,115,Coco kan het!,Loes Riphagen,4,21,36,2025-W47,82001
+top60,115,500 airfryer gerechten,Valentina Harris,12,42,60,2026-W52,50679
 top60,114,Het boek Kaïn,Marianne Fredriksson,6,27,44,2004-W20,5746
 top60,114,Vlucht uit het land van de vrijheid,Anna Meijerink,8,25,57,2007-W14,17650
 top60,114,Het Sinterklaasboek voor peuters en kleuters,Marianne Busser & Ron Schröder,7,24,40,2009-W47,40420
@@ -3586,7 +3590,6 @@ top60,114,Kijk niet terug,Nora Roberts,4,27,45,2018-W22,22577
 top60,114,De langste adem,Arielle Veerman,4,19,45,2020-W13,43015
 top60,114,"Coco, kijk uit!",Loes Riphagen,6,22,51,2022-W41,75891
 top60,114,Koersen op geluk,Thomas Dekker,6,9,60,2022-W49,78296
-top60,114,500 airfryer gerechten,Valentina Harris,11,42,48,2025-W52,50679
 top60,114,Wij vinden dat fijn,Stéphanie Hoogenberk,4,25,51,2026-W21,91341
 top60,113,Vier visies op de dood. Boekenweekessays 2003,,2,3,6,2003-W13,7265
 top60,113,Sultana's leven,Jean P. Sasson,5,32,56,2004-W36,2205
@@ -3674,7 +3677,6 @@ top60,109,Hebben en zijn,Dimitri Verhulst,4,19,58,2022-W24,76365
 top60,109,Lourdes aan de Maas,Michel van Egmond & Martijn Krabbendam,4,23,35,2023-W25,80357
 top60,109,Zonder afscheid,Harlan Coben & Reese Witherspoon,3,16,35,2025-W45,89259
 top60,109,Quinn en Aaron shorts,Quinn Bezemer & Aaron Bezemer,6,31,42,2025-W49,88864
-top60,109,Medusa,Lars Kepler,2,5,8,2026-W51,93885
 top60,108,Toen wij volwassen waren,Anne Tyler,4,17,52,2004-W23,2305
 top60,108,Avonturen van Tom Poes. Deel 6,Marten Toonder,4,15,57,2007-W10,24072
 top60,108,Het geheim van Montague,Santa Montefiore,7,37,44,2009-W18,21357
@@ -3911,7 +3913,6 @@ top60,96,Lang zal ik lekker leven,Peter Kanne,3,21,43,2026-W09,90387
 top60,96,As Good As It Gets,Kelly Weekers,3,8,44,2026-W23,91566
 top60,96,De laatste ochtend,Samuel Bjørk,8,45,53,2026-W34,91576
 top60,96,Wen er maar aan,Maike Meijer,5,21,58,2026-W45,92969
-top60,96,Bravoer,Tobias Camman,5,3,50,2026-W51,93699
 top60,95,Dubbele leugen,Mary Higgins Clark,4,29,39,2003-W43,2575
 top60,95,De vrouwen van Fossil Nash,Adam Armstrong,6,35,42,2004-W34,1957
 top60,95,Komt een vrouw bij de dokter. Platina editie.,Kluun,4,25,29,2006-W20,6266
@@ -4175,6 +4176,7 @@ top60,84,Omdenken in opvoeding,Berthold Gunster,5,37,47,2022-W01,67480
 top60,84,Reiziger 9. Vertel het de bijen 1.,Diana Gabaldon,3,2,57,2022-W11,75517
 top60,84,Voor elkaar,Toon Tellegen,8,28,57,2023-W37,80873
 top60,84,Van vliegeren tot vogelspotten,Marianne Busser & Ron Schröder,3,11,38,2023-W42,77749
+top60,84,Pak de regie,Astrid Holleeder,5,18,51,2026-W52,93779
 top60,83,Kies voor vrijheid,Geert Wilders,2,18,18,2005-W18,7713
 top60,83,Heb je in je hoofd nog ruimte voor waanzinnige plannen,Loesje,3,28,40,2008-W18,47042
 top60,83,"Knaag gezond, Geronimo!",Geronimo Stilton,3,22,25,2009-W43,64762
@@ -4215,6 +4217,7 @@ top60,82,Irene Schouten,Robbert de Rijk,3,18,44,2024-W47,85655
 top60,82,De goeroe en de baron,Rick Nieman,3,19,57,2026-W18,91138
 top60,82,Het vogelboek,Jackie Morris & Robert Macfarlane,2,20,20,2026-W22,91518
 top60,82,Gül & Derksen,Johan Derksen & Lale Gül,3,25,50,2026-W50,93747
+top60,82,De wintertuin,Kristin Hannah,6,37,37,2026-W52,93184
 top60,81,Het Ajax boek,Michel Sleutelberg,5,38,51,2003-W50,4102
 top60,81,Schoon. Het grote schoonmaakboek …,Claudette Halkes & Annemarieke Piers,5,29,52,2004-W24,6345
 top60,81,Familiealbum,Danielle Steel,4,28,60,2005-W21,2606
@@ -4424,7 +4427,6 @@ top60,74,De AlfabetBeter,Ronald Snijders & Fedor Eldijk,3,19,48,2020-W49,72312
 top60,74,Wankel koninkrijk,Tim de Wit,5,37,60,2022-W31,76771
 top60,74,Stille angst,Robert Bryndza,3,17,51,2023-W45,81876
 top60,74,Leeuw,Deon Meyer,3,27,47,2024-W14,83275
-top60,74,Pak de regie,Astrid Holleeder,4,18,45,2026-W51,93779
 top60,73,Echt verliefd!,Cathy Kelly,5,26,56,2003-W19,4635
 top60,73,Oud kwaad,John Connolly,5,27,60,2003-W32,4299
 top60,73,Grunberg rond de wereld,Arnon Grunberg,3,30,30,2004-W14,3979
@@ -4647,6 +4649,7 @@ top60,66,Traden doe je zo!,Chris Janssens & Berry Vrolijk,2,6,50,2024-W03,82078
 top60,66,Fort Negen,Maarten Langeslag,2,11,45,2025-W39,88759
 top60,66,Lang leve Amerika,Raymond Mens,3,21,50,2026-W30,92191
 top60,66,De NEEhoorn,Marc-Uwe Kling & Astrid Henn,4,29,60,2026-W44,93069
+top60,66,Valken & toekans,Patrick Pouw,2,28,28,2026-W52,93940
 top60,65,De liefde. Het boek met alle antwoorden,Carol Bolt,2,25,25,2003-W08,5188
 top60,65,Was ik maar nooit gegaan!,Diverse auteurs,3,25,51,2003-W26,4374
 top60,65,Bruiloft aan zee,Abdelkader Benali,5,32,48,2003-W31,2867
@@ -4825,7 +4828,6 @@ top60,60,Eet als een expert 2.0,"Liesbeth Smit, Marijke Berkenpas, Gaby Herweije
 top60,60,De wereld rond met Project Gezond,Natalia Rakhorst & Walter Rakhorst,1,1,1,2026-W40,92951
 top60,60,Texel,Kiki van Dijk,2,13,49,2026-W45,93404
 top60,60,Zwemmen in het geld,Milou Brand,2,11,51,2026-W51,92955
-top60,60,Het kerstdiner,Suzanne Vermeer,1,1,1,2026-W51,93937
 top60,59,Daar ligt het,Eva Gerlach,1,2,2,2003-W06,3658
 top60,59,"Zomerhuis, later",Judith Hermann,2,26,26,2005-W45,3616
 top60,59,Hoe overleef ik mijn eerste zoen?,Francine Oomen,3,33,55,2005-W47,32502
@@ -4888,7 +4890,6 @@ top60,58,Jaimy,Joep Scheepers,1,3,3,2025-W51,89954
 top60,58,De babyboomerbiljoenen,Jona van Loenen,1,3,3,2026-W40,92953
 top60,58,Insane,Mel Wallis de Vries,1,3,3,2026-W45,93499
 top60,58,Bo van Broodje Dunner,Bo de Wit,1,3,3,2026-W50,93884
-top60,58,De wintertuin,Kristin Hannah,5,46,52,2026-W51,93184
 top60,57,De mannen van '63,M. Koolhaas & J. vd Vooren,3,34,56,2003-W09,5717
 top60,57,De erfenis van Pim,Prof. Dr. Bob Smalhout,3,34,53,2003-W21,5166
 top60,57,Speurboekje voor de jonge boswachter,Frans Buissink,2,8,8,2003-W41,5719
@@ -5244,6 +5245,7 @@ top60,50,Skorpio,Deon Meyer,3,33,59,2026-W23,91570
 top60,50,Het Binnenhof van Jaïr,Jaïr Ferwerda,2,19,53,2026-W23,91664
 top60,50,Diepe liefde,Anne de Jong,1,11,11,2026-W38,92771
 top60,50,Boter,Asako Yuzuki,2,15,57,2026-W47,92354
+top60,50,Fokke en Sukke. Het afzien van 2026,"John Reid, Bastiaan Geleijnse & Jean Marc van Tol",3,41,46,2026-W52,93722
 top60,49,52 sonnetten bij het verglijden van de eeuw,Gerrit Komrij,1,12,12,2003-W06,3805
 top60,49,De overwinning,Danielle Steel,2,30,43,2003-W22,2520
 top60,49,Het geheim,Anna Enquist,2,28,45,2005-W04,4257
@@ -5550,6 +5552,7 @@ top60,44,Foto's van zonnige dagen,Thomas Verbogt,3,36,43,2026-W13,90566
 top60,44,Dinnerparty,Kirsten van der Stelt,1,17,17,2026-W25,91963
 top60,44,Boeket haken,Sascha Blase-Van Wagtendonk,1,17,17,2026-W28,92189
 top60,44,Het C.R.U.I.S.E. complot,Timon Verbeeck,2,36,36,2026-W42,92991
+top60,44,"Toos van der Valk, mijn ontvoering",Elle van Rijn,2,39,39,2026-W52,93889
 top60,43,De muur 4,Mart Smeets,3,42,42,2003-W28,1566
 top60,43,Dag van bevrijding,Andy MacNab,2,35,44,2003-W38,4645
 top60,43,Hard Gras 36,<onbekend>,3,39,53,2003-W41,1572
@@ -5583,6 +5586,7 @@ top60,43,Blauwdruk Nederland,"Thierry Baudet, Frederik Jansen, Joris van den Oet
 top60,43,De zussen van de bosbessenboerderij,Manuela Inusa,1,18,18,2026-W06,90311
 top60,43,Elke dag lekker,Ramon Brugman,1,18,18,2026-W43,93273
 top60,43,"Stop maar met zoeken, je hebt het al gevonden",Willemijn Welten,1,18,18,2026-W47,93705
+top60,43,Big City,Bart Chabot,2,22,57,2026-W52,93864
 top60,42,The Green Mile,Stephen King,1,19,19,2003-W05,2515
 top60,42,Zonder genade,Renate Dorrestein,4,39,53,2003-W12,2828
 top60,42,Kat & muis,Ian Rankin,2,28,52,2004-W13,2522
@@ -5790,7 +5794,6 @@ top60,39,De geheime weerwolf,Paul van Loon,2,33,50,2026-W42,92699
 top60,39,Michiel Kramer,André Valkeman,1,22,22,2026-W42,93077
 top60,39,De leukste moeders hebben ADHD,Wendy de Pree,1,22,22,2026-W43,93274
 top60,39,Wees een man,Dai Carter,1,22,22,2026-W49,93844
-top60,39,Big City,Bart Chabot,1,22,22,2026-W51,93864
 top60,38,Dark star safari,Paul Theroux,2,33,33,2003-W18,5058
 top60,38,Stoppen met roken,Allen Carr,2,26,58,2004-W04,20941
 top60,38,Het Amsterdam boek,Mariëlle Hageman,2,26,26,2004-W06,7118
@@ -6062,7 +6065,6 @@ top60,35,Ingesneeuwd in de Apple Spice B&B,Valerie Bowman,1,26,26,2026-W40,92964
 top60,35,Spot aan! - Op het podium met groep 3-4,Diverse auteurs,2,29,58,2026-W42,92724
 top60,35,De spin die veel scheetjes laat,Filemon Wesselink & Clarinde Wesselink,2,29,29,2026-W46,51539
 top60,35,Knoester,Dennis Jansen,1,26,26,2026-W46,93594
-top60,35,Fokke en Sukke. Het afzien van 2026,"John Reid, Bastiaan Geleijnse & Jean Marc van Tol",2,41,46,2026-W51,93722
 top60,34,Wim Duisenberg,B. de Haas & C. van Lotringen,1,27,27,2003-W25,2842
 top60,34,Brandpunt,Lee Child,2,43,45,2003-W33,2561
 top60,34,Oranjebitter,Thieu Vaessen,1,27,27,2003-W39,5625
@@ -6133,6 +6135,7 @@ top60,34,Hoofd boven water,Winnifred Noorlander,2,42,42,2026-W44,92968
 top60,34,Feedback is een cadeautje,Japke-d. Bouma,1,27,27,2026-W44,93409
 top60,34,De gevangene,Freida McFadden,1,27,27,2026-W46,93595
 top60,34,Mila en de slimme smaragd,Djamila & Daniëlle Bakhuis,2,29,59,2026-W49,93781
+top60,34,Tot alles in beweging komt,Ester Naomi Perquin,3,38,52,2026-W52,89586
 top60,33,Een hotel op het dak van de wereld,Alec le Sueur,1,28,28,2003-W05,6385
 top60,33,Omwille van de troon,Tomas Ross,3,41,59,2003-W26,2308
 top60,33,Derde legende - Robbie de Hand,Raymond E. Feist,1,28,28,2003-W37,1936
@@ -6193,7 +6196,6 @@ top60,33,SmaakMenutie - het boek,Tim Nieuwpoort & Erik Stern,1,28,28,2025-W38,88
 top60,33,Vanilla,Ype Driessen,1,28,28,2026-W08,90459
 top60,33,Acht jaar,Chantal van Gastel,1,28,28,2026-W26,92042
 top60,33,Als het thuis niet veilig is,Marloes Alferink & Alwin Grijseels,1,28,28,2026-W40,92965
-top60,33,Valken & toekans,Patrick Pouw,1,28,28,2026-W51,93940
 top60,32,Tegen de decadentie,Paul Cliteur,2,32,58,2004-W15,3652
 top60,32,Nu of nooit,Marian Keyes,4,40,56,2004-W34,1960
 top60,32,Nederland Wereldland,Pim van Schaik,1,29,29,2004-W52,7304
@@ -6776,7 +6778,6 @@ top60,25,De slimste keuken,Pascale Naessens,1,36,36,2026-W36,92597
 top60,25,Deze ridder zegt nee,Lucy Rowland & Kate Hindley,1,36,36,2026-W46,29324
 top60,25,De Grote Vriendelijke 100 en Doorlezers,Bas Maliepaard & Jaap Friso,2,46,51,2026-W50,93845
 top60,25,Legendarische liefde,Melianthe Nicolai & Joost Boormans,2,42,42,2026-W51,93847
-top60,25,Tot alles in beweging komt,Ester Naomi Perquin,2,38,59,2026-W51,89586
 top60,24,Hoogwater,Inez Flameling,2,48,48,2003-W06,1815
 top60,24,Ver na middernacht,Iris Johansen,3,51,53,2003-W31,2567
 top60,24,Dooi,Rascha Peper,2,47,51,2004-W06,2851
@@ -7022,7 +7023,6 @@ top60,22,Europa in 7½ hoofdstukken,Timothy Garton Ash,1,39,39,2026-W39,92798
 top60,22,Lucy en Donker,Karst-Janneke Rogaar,1,39,39,2026-W41,92986
 top60,22,Café-Restaurant Amsterdam,Café-Restaurant Amsterdam,1,39,39,2026-W45,93453
 top60,22,AI AI AI,Anna Gimbrère & Jim Jansen,2,48,48,2026-W51,93785
-top60,22,"Toos van der Valk, mijn ontvoering",Elle van Rijn,1,39,39,2026-W51,93889
 top60,21,De wolvenlus,Nicholas Evans,1,40,40,2003-W05,1932
 top60,21,De Godmother,Bart Middelburg & Paul Vugts,2,48,53,2004-W33,2914
 top60,21,Bij de les,Hella S. Haasse,2,42,42,2004-W46,2883
@@ -8979,6 +8979,7 @@ top60,3,Kleine aap en Broertje,Mies van Hout,1,58,58,2026-W41,92993
 top60,3,Het onverwachte begin,Soraya Lane,1,58,58,2026-W43,93282
 top60,3,In memoriam,Veran Heijboer & Angelique van Hoek,1,58,58,2026-W46,93604
 top60,3,nijntje zingt voor sinterklaas,Dick Bruna,1,58,58,2026-W47,93209
+top60,3,Dikkie Dik krijgt bezoek,Jet Boeke,1,58,58,2026-W52,93890
 top60,2,De ontvoering van Alfred Heineken,Peter R. de Vries,1,59,59,2003-W07,3093
 top60,2,De hufter op het witte paard,Ildikó von Kürthy,1,59,59,2003-W15,2160
 top60,2,Zwart huis,Stephen King,1,59,59,2003-W36,2547
